@@ -1,0 +1,7 @@
+,train,val,test,val %,test %
+freshapples,1458,315,315,15.1,15.1
+freshbanana,1368,297,297,15.1,15.1
+freshoranges,1296,279,279,15.0,15.0
+rottenapples,2061,441,441,15.0,15.0
+rottenbanana,1926,414,414,15.0,15.0
+rottenoranges,1404,297,297,14.9,14.9
