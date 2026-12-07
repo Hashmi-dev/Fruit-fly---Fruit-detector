@@ -1,0 +1,2 @@
+model,val_accuracy,test_accuracy,val_macro_f1,test_macro_f1,val_fresh_rotten_accuracy,test_fresh_rotten_accuracy,trainable_parameters
+proposed: flyvis config D (fine-tuning never beat the frozen start),0.684287812041116,0.7185511502692119,0.6727043196346442,0.7040441229011204,0.784630445423397,0.8081253059226627,1390

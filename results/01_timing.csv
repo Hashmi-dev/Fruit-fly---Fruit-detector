@@ -1,6 +1,6 @@
 what,minutes,device
-"frozen features, all 13599 images, flash",25.1,cpu
-"frozen features, all 13599 images, sweep",42.3,cpu
-fine-tune: 1 epoch on all 9513 training images,34.1,cpu
-fine-tune: 1 epoch on a 1800-image subset,6.5,cpu
-"fine-tune: validation pass (2043 images, no gradients)",3.8,cpu
+"frozen features, all 13599 images, flash",1.1,cuda
+"frozen features, all 13599 images, sweep",1.2,cuda
+fine-tune: 1 epoch on all 9513 training images,1.5,cuda
+fine-tune: 1 epoch on a 1800-image subset,0.3,cuda
+"fine-tune: validation pass (2043 images, no gradients)",0.2,cuda

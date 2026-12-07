@@ -1,0 +1,6 @@
+model,trainable_parameters
+fly: head only,786
+fly: head + synapse strengths,1390
+fly: head + synapse strengths + time constants,1455
+tiny CNN (baseline 2),1586
+larger CNN (reference),23686

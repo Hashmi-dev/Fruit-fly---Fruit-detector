@@ -255,3 +255,83 @@ def plot_hex(ax, values, cmap="gray", vmin=None, vmax=None):
     ax.set_xticks([])  # no tick marks; it is a picture
     ax.set_yticks([])  # same for the vertical axis
     return points  # returned so the caller can add a colorbar
+
+
+# ---------------------------------------------------------------------------
+# Whole splits in memory (used by notebooks 03, 04 and 06)
+# ---------------------------------------------------------------------------
+def load_split_images(split, size):
+    """Load every image of one split as gray (size x size) pictures.
+
+    split: "train", "val" or "test" (the CSV files written by notebook 00).
+    Opening 13,599 PNG files is slow, so the result is saved to data/features/ and reused next time.
+    Returns (images, labels, paths): images is a uint8 array (n, size, size) with values 0..255.
+    """
+    import pandas as pd  # imported here so notebooks that never call this do not need pandas
+
+    table = pd.read_csv(os.path.join("data", "splits", split + ".csv"))  # the list of images in this split
+    cache_file = os.path.join("data", "features", "gray" + str(size) + "_" + split + ".npy")  # where the copy lives
+    images = None  # will hold the array of images
+    if os.path.exists(cache_file):
+        images = np.load(cache_file)  # fast path: read the saved copy
+        if len(images) != len(table):
+            images = None  # the split changed since the copy was made, so rebuild it
+    if images is None:
+        images = np.zeros((len(table), size, size), dtype=np.uint8)  # one byte per pixel keeps memory small
+        for i, path in enumerate(table["path"]):
+            image = Image.open(path).convert("RGB").convert("L")  # same gray conversion as load_gray_image
+            images[i] = np.asarray(image.resize((size, size)))  # resize and store
+        os.makedirs(os.path.dirname(cache_file), exist_ok=True)  # make sure the folder exists
+        np.save(cache_file, images)  # save the copy for next time
+    return images, table["label"].to_numpy(), table["path"].tolist()
+
+
+# ---------------------------------------------------------------------------
+# Small CNN (baseline 2; built here so notebooks 03 and 06 create exactly the same model)
+# ---------------------------------------------------------------------------
+def make_cnn(c1, c2, c3, in_channels=1, n_classes=len(CLASS_NAMES)):
+    """A tiny CNN for 64 x 64 images: 3 conv layers, then one linear layer.
+
+    c1, c2, c3: number of filters in the three conv layers (this sets the model size).
+    in_channels: 1 for a gray image (fruit notebooks), 2 for the video notebook (picture + motion).
+    n_classes: number of output scores (6 fruit classes by default).
+    Layer positions matter for notebook 06: [7] is the last conv output, [:10] gives the feature vector.
+    """
+    nn = torch.nn  # short name for the layers module
+    return nn.Sequential(
+        nn.Conv2d(in_channels, c1, kernel_size=3, padding=1),  # [0] input channels in, c1 feature maps out (64 x 64)
+        nn.ReLU(),  # [1] keep positive responses only
+        nn.MaxPool2d(2),  # [2] halve the size: 64 -> 32
+        nn.Conv2d(c1, c2, kernel_size=3, padding=1),  # [3] second conv layer (32 x 32)
+        nn.ReLU(),  # [4]
+        nn.MaxPool2d(2),  # [5] halve again: 32 -> 16
+        nn.Conv2d(c2, c3, kernel_size=3, padding=1),  # [6] third conv layer (16 x 16)
+        nn.ReLU(),  # [7] the last feature maps (Grad-CAM looks at these)
+        nn.AdaptiveAvgPool2d(1),  # [8] average each feature map over the whole image
+        nn.Flatten(),  # [9] turn (batch, c3, 1, 1) into (batch, c3): the feature vector
+        nn.Linear(c3, n_classes),  # [10] one score per class
+    )
+
+
+def count_trainable(parameters):
+    """Count how many single numbers are in a list of trainable tensors."""
+    return int(sum(p.numel() for p in parameters if p.requires_grad))
+
+
+def plot_confusion(ax, true_labels, predicted_labels, title):
+    """Draw a 6 x 6 confusion matrix (rows = true class, columns = predicted class) on a matplotlib axis."""
+    from sklearn.metrics import confusion_matrix  # counts how often each true class got each prediction
+
+    matrix = confusion_matrix(true_labels, predicted_labels, labels=list(range(len(CLASS_NAMES))))  # 6 x 6 counts
+    ax.imshow(matrix, cmap="Blues")  # darker blue = more images
+    for row in range(matrix.shape[0]):
+        for col in range(matrix.shape[1]):
+            color = "white" if matrix[row, col] > matrix.max() / 2 else "black"  # readable on dark and light cells
+            ax.text(col, row, str(matrix[row, col]), ha="center", va="center", color=color, fontsize=8)  # the count
+    ax.set_xticks(range(len(CLASS_NAMES)))  # one tick per class
+    ax.set_xticklabels(CLASS_NAMES, rotation=45, ha="right", fontsize=8)  # class names along the bottom
+    ax.set_yticks(range(len(CLASS_NAMES)))  # one tick per class
+    ax.set_yticklabels(CLASS_NAMES, fontsize=8)  # class names along the side
+    ax.set_xlabel("predicted")  # columns
+    ax.set_ylabel("true")  # rows
+    ax.set_title(title, fontsize=10)  # which model this is

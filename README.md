@@ -29,15 +29,30 @@ network (a few MB) into `data/flyvis`.
 | `00_setup_and_data.ipynb` | Checks the setup, counts images, makes the train / val / test split |
 | `01_fly_eye_input.ipynb` | Turns photos into the fly's-eye view, shows neuron activity, measures speed |
 | `02_baseline1_frozen_flyvis.ipynb` | Baseline 1: simple classifiers on the frozen fly network |
+| `03_baseline2_small_cnn.ipynb` | Baseline 2: a tiny CNN matched in size to the fly model, plus a larger reference CNN |
+| `04_proposed_finetune_flyvis.ipynb` | Proposed model: fine-tuning the fly network on fruit (six settings) |
+| `06_results_and_qualitative.ipynb` | Final table, confusion matrices, error cases, Grad-CAM, t-SNE |
+| `07_fly_security_guard.ipynb` | Fun extension: the frozen fly network watches CCTV clips and says fight or no fight |
+| `unity/` | "Fly Guard", a small Unity game that plays back the fly guard's verdicts (see `unity/README.md`) |
+| `poster/` | The research poster (PowerPoint and PDF) and the scripts that build it from the results |
+| `checkpoints/` | Saved weights of the CNNs and the fly settings |
 | `data/splits/` | The split used by every notebook (by original photo, so no photo is in two splits) |
 | `results/` | Every number, as CSV |
 | `figures/` | Every figure, as PNG |
 
 ## Status
 
-- Done: notebooks 00, 01, 02.
-- Next: 03 (small CNN baseline), 04 (fine-tune the fly network, at least four
-  settings), 06 (final table and figures). 05 (ResNet-18 reference) and 07 are optional.
+- Done: notebooks 00, 01, 02, 03, 04, 06 (fruit study; final numbers in `results/final_table.csv`) and 07
+  (security-guard extension; numbers in `results/07_guard_results.csv`).
+- Not done: 05 (ResNet-18 reference), optional.
+- The Unity game has not been opened in Unity yet.
+- Notebook 06 has three "write here" cells (error cases, disagreements, Grad-CAM) for the author's own comments.
+
+## Main result
+
+The frozen fly network with a simple classifier beats chance by a wide margin. Fine-tuning the fly network
+did not improve it in any setting, and a tiny CNN of similar size scores a few points higher.
+See `results/final_table.csv` and `results/proposed_hparams.csv` for the numbers.
 
 ## Things to know before continuing
 
@@ -47,9 +62,13 @@ network (a few MB) into `data/flyvis`.
   (`USE_OFFICIAL_TEST_FOLDER`) to go back to the official folders.
 - The fly network has 65 cell types and only 734 trainable numbers, so the CNN
   baseline should be very small for a fair comparison.
-- Timings in `results/01_timing.csv` were measured on a laptop CPU. On a GPU,
-  rerun notebook 01 to get new timings before planning notebook 04.
-- `data/features/` (cached fly features) is not in git. Notebook 02 rebuilds it
-  when rerun.
+- All saved results come from runs on an RTX 4090. On a CPU the notebooks still run, but
+  notebook 04 takes hours instead of minutes.
+- Fine-tuning the fly network needs very small learning rates (about 1e-6) for its own parameters.
+  The plan's rates (3e-4, 1e-4) made training unstable; notebook 04 shows that first attempt.
+- `data/features/` (cached fly features and image arrays, about 2 GB) is not in git. Notebooks 02 to 04
+  rebuild it when rerun.
+- Notebook 07 needs the video dataset: `git clone https://github.com/seymanurakti/fight-detection-surv-dataset data/raw_video/fight-detection-surv-dataset`,
+  and the `ffmpeg` program. RWF-2000 was considered first, but its authors have withdrawn the videos.
 - Rules for the code: everything in notebooks, beginner-friendly, a comment on
   every line, seed 42, no hard-coded results, save every result to disk.

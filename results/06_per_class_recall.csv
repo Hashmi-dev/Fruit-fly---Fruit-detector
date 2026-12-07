@@ -1,0 +1,31 @@
+model,class,recall
+frozen fly + logistic regression,freshapples,0.5492063492063493
+frozen fly + logistic regression,freshbanana,0.9124579124579124
+frozen fly + logistic regression,freshoranges,0.8351254480286738
+frozen fly + logistic regression,rottenapples,0.7165532879818595
+frozen fly + logistic regression,rottenbanana,0.9516908212560387
+frozen fly + logistic regression,rottenoranges,0.4006734006734007
+frozen fly + k-NN,freshapples,0.6285714285714286
+frozen fly + k-NN,freshbanana,0.8181818181818182
+frozen fly + k-NN,freshoranges,0.5053763440860215
+frozen fly + k-NN,rottenapples,0.5578231292517006
+frozen fly + k-NN,rottenbanana,0.8454106280193237
+frozen fly + k-NN,rottenoranges,0.38047138047138046
+tiny CNN,freshapples,0.5206349206349207
+tiny CNN,freshbanana,0.9696969696969697
+tiny CNN,freshoranges,0.8064516129032258
+tiny CNN,rottenapples,0.8344671201814059
+tiny CNN,rottenbanana,0.927536231884058
+tiny CNN,rottenoranges,0.49158249158249157
+larger CNN (reference),freshapples,0.7396825396825397
+larger CNN (reference),freshbanana,0.9663299663299664
+larger CNN (reference),freshoranges,0.7885304659498208
+larger CNN (reference),rottenapples,0.8208616780045351
+larger CNN (reference),rottenbanana,0.9589371980676329
+larger CNN (reference),rottenoranges,0.7407407407407407
+proposed fly model,freshapples,0.5206349206349207
+proposed fly model,freshbanana,0.9461279461279462
+proposed fly model,freshoranges,0.6810035842293907
+proposed fly model,rottenapples,0.7346938775510204
+proposed fly model,rottenbanana,0.9468599033816425
+proposed fly model,rottenoranges,0.3939393939393939

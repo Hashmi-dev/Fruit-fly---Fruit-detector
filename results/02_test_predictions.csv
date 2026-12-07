@@ -42,7 +42,7 @@ data/raw/test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.04.42 PM.png
 data/raw/test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.06.23 PM.png,0,1,5,0
 data/raw/test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.09.10 PM.png,0,3,0,0
 data/raw/test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.14.44 PM.png,0,3,3,0
-data/raw/test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.20.42 PM.png,0,2,0,0
+data/raw/test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.20.42 PM.png,0,1,0,0
 data/raw/test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.23.23 PM.png,0,1,3,5
 data/raw/test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.26.05 PM.png,0,3,0,0
 data/raw/test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.32.50 PM.png,0,5,0,2
@@ -148,7 +148,7 @@ data/raw/test/freshoranges/rotated_by_60_Screen Shot 2018-06-13 at 12.10.21 AM.p
 data/raw/test/freshoranges/rotated_by_60_Screen Shot 2018-06-13 at 12.15.39 AM.png,2,5,2,5
 data/raw/test/freshoranges/rotated_by_75_Screen Shot 2018-06-13 at 12.01.23 AM.png,2,4,2,5
 data/raw/test/freshoranges/rotated_by_75_Screen Shot 2018-06-13 at 12.01.32 AM.png,2,2,2,2
-data/raw/test/freshoranges/rotated_by_75_Screen Shot 2018-06-13 at 12.03.27 AM.png,2,2,2,2
+data/raw/test/freshoranges/rotated_by_75_Screen Shot 2018-06-13 at 12.03.27 AM.png,2,4,2,2
 data/raw/test/freshoranges/rotated_by_75_Screen Shot 2018-06-13 at 12.04.34 AM.png,2,4,2,2
 data/raw/test/freshoranges/rotated_by_75_Screen Shot 2018-06-13 at 12.06.01 AM.png,2,4,2,5
 data/raw/test/freshoranges/rotated_by_75_Screen Shot 2018-06-13 at 12.07.46 AM.png,2,4,2,5
@@ -157,7 +157,7 @@ data/raw/test/freshoranges/rotated_by_75_Screen Shot 2018-06-13 at 12.19.36 AM.p
 data/raw/test/freshoranges/rotated_by_75_Screen Shot 2018-06-13 at 12.20.15 AM.png,2,4,2,3
 data/raw/test/freshoranges/saltandpepper_Screen Shot 2018-06-12 at 11.58.56 PM.png,2,3,2,2
 data/raw/test/freshoranges/saltandpepper_Screen Shot 2018-06-13 at 12.01.23 AM.png,2,3,2,3
-data/raw/test/freshoranges/saltandpepper_Screen Shot 2018-06-13 at 12.01.32 AM.png,2,1,2,2
+data/raw/test/freshoranges/saltandpepper_Screen Shot 2018-06-13 at 12.01.32 AM.png,2,1,5,2
 data/raw/test/freshoranges/saltandpepper_Screen Shot 2018-06-13 at 12.03.27 AM.png,2,3,2,2
 data/raw/test/freshoranges/saltandpepper_Screen Shot 2018-06-13 at 12.08.41 AM.png,2,3,5,2
 data/raw/test/freshoranges/saltandpepper_Screen Shot 2018-06-13 at 12.08.48 AM.png,2,3,2,2
@@ -218,7 +218,7 @@ data/raw/test/rottenapples/rotated_by_45_Screen Shot 2018-06-08 at 2.42.06 PM.pn
 data/raw/test/rottenapples/rotated_by_45_Screen Shot 2018-06-08 at 2.42.30 PM.png,3,3,3,4
 data/raw/test/rottenapples/rotated_by_45_Screen Shot 2018-06-08 at 2.42.52 PM.png,3,3,3,5
 data/raw/test/rottenapples/rotated_by_45_Screen Shot 2018-06-08 at 2.44.13 PM.png,3,4,5,5
-data/raw/test/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.17.25 PM.png,3,3,3,3
+data/raw/test/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.17.25 PM.png,3,3,0,3
 data/raw/test/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.23.51 PM.png,3,3,3,5
 data/raw/test/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.41.14 PM.png,3,3,3,5
 data/raw/test/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.47.13 PM.png,3,3,0,3
@@ -478,7 +478,7 @@ data/raw/train/freshapples/rotated_by_30_Screen Shot 2018-06-08 at 4.59.57 PM.pn
 data/raw/train/freshapples/rotated_by_30_Screen Shot 2018-06-08 at 5.00.26 PM.png,0,3,0,0
 data/raw/train/freshapples/rotated_by_30_Screen Shot 2018-06-08 at 5.04.31 PM.png,0,3,0,0
 data/raw/train/freshapples/rotated_by_30_Screen Shot 2018-06-08 at 5.05.41 PM.png,0,1,0,0
-data/raw/train/freshapples/rotated_by_30_Screen Shot 2018-06-08 at 5.06.23 PM.png,0,5,5,0
+data/raw/train/freshapples/rotated_by_30_Screen Shot 2018-06-08 at 5.06.23 PM.png,0,1,5,0
 data/raw/train/freshapples/rotated_by_30_Screen Shot 2018-06-08 at 5.10.43 PM.png,0,3,3,0
 data/raw/train/freshapples/rotated_by_30_Screen Shot 2018-06-08 at 5.11.59 PM.png,0,3,0,0
 data/raw/train/freshapples/rotated_by_30_Screen Shot 2018-06-08 at 5.13.18 PM.png,0,1,0,3
@@ -530,7 +530,7 @@ data/raw/train/freshapples/rotated_by_45_Screen Shot 2018-06-08 at 5.32.50 PM.pn
 data/raw/train/freshapples/rotated_by_60_Screen Shot 2018-06-08 at 5.00.26 PM.png,0,3,2,3
 data/raw/train/freshapples/rotated_by_60_Screen Shot 2018-06-08 at 5.04.31 PM.png,0,3,0,0
 data/raw/train/freshapples/rotated_by_60_Screen Shot 2018-06-08 at 5.04.42 PM.png,0,3,3,3
-data/raw/train/freshapples/rotated_by_60_Screen Shot 2018-06-08 at 5.06.23 PM.png,0,5,5,0
+data/raw/train/freshapples/rotated_by_60_Screen Shot 2018-06-08 at 5.06.23 PM.png,0,1,5,0
 data/raw/train/freshapples/rotated_by_60_Screen Shot 2018-06-08 at 5.09.10 PM.png,0,3,0,0
 data/raw/train/freshapples/rotated_by_60_Screen Shot 2018-06-08 at 5.10.11 PM.png,0,3,0,0
 data/raw/train/freshapples/rotated_by_60_Screen Shot 2018-06-08 at 5.10.43 PM.png,0,3,3,3
@@ -611,7 +611,7 @@ data/raw/train/freshapples/saltandpepper_Screen Shot 2018-06-08 at 5.28.48 PM.pn
 data/raw/train/freshapples/saltandpepper_Screen Shot 2018-06-08 at 5.32.43 PM.png,0,3,3,0
 data/raw/train/freshapples/saltandpepper_Screen Shot 2018-06-08 at 5.32.50 PM.png,0,3,0,2
 data/raw/train/freshapples/saltandpepper_Screen Shot 2018-06-08 at 5.33.55 PM.png,0,3,0,3
-data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 4.59.57 PM.png,0,4,0,3
+data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 4.59.57 PM.png,0,3,0,3
 data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.00.26 PM.png,0,5,3,0
 data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.04.31 PM.png,0,1,5,0
 data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.04.42 PM.png,0,1,3,1
@@ -628,7 +628,7 @@ data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.14.01 PM.png,
 data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.14.44 PM.png,0,4,0,0
 data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.16.28 PM.png,0,1,3,0
 data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.16.44 PM.png,0,4,0,0
-data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.17.34 PM.png,0,0,3,0
+data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.17.34 PM.png,0,0,0,0
 data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.20.42 PM.png,0,1,0,5
 data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.22.53 PM.png,0,4,3,0
 data/raw/train/freshapples/translation_Screen Shot 2018-06-08 at 5.23.23 PM.png,0,4,2,2
@@ -752,7 +752,7 @@ data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 10.05.20 PM.p
 data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 10.06.19 PM.png,1,5,0,4
 data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 10.07.52 PM.png,1,5,1,1
 data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.39.08 PM.png,1,1,1,1
-data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.39.33 PM.png,1,2,1,1
+data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.39.33 PM.png,1,1,1,1
 data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.39.58 PM.png,1,1,1,3
 data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.42.18 PM.png,1,1,1,1
 data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.42.41 PM.png,1,1,1,1
@@ -772,7 +772,7 @@ data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.55.42 PM.pn
 data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.56.23 PM.png,1,1,1,1
 data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.57.25 PM.png,1,1,1,1
 data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.57.46 PM.png,1,5,1,1
-data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.58.36 PM.png,1,2,1,1
+data/raw/train/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.58.36 PM.png,1,1,1,1
 data/raw/train/freshbanana/rotated_by_60_Screen Shot 2018-06-12 at 10.00.00 PM.png,1,2,1,1
 data/raw/train/freshbanana/rotated_by_60_Screen Shot 2018-06-12 at 10.00.30 PM.png,1,1,1,1
 data/raw/train/freshbanana/rotated_by_60_Screen Shot 2018-06-12 at 10.01.58 PM.png,1,2,5,3
@@ -907,14 +907,14 @@ data/raw/train/freshbanana/vertical_flip_Screen Shot 2018-06-12 at 9.57.42 PM.pn
 data/raw/train/freshbanana/vertical_flip_Screen Shot 2018-06-12 at 9.57.46 PM.png,1,1,1,1
 data/raw/train/freshbanana/vertical_flip_Screen Shot 2018-06-12 at 9.58.36 PM.png,1,1,1,1
 data/raw/train/freshoranges/Screen Shot 2018-06-12 at 11.52.03 PM.png,2,3,2,2
-data/raw/train/freshoranges/Screen Shot 2018-06-12 at 11.55.00 PM.png,2,1,5,2
+data/raw/train/freshoranges/Screen Shot 2018-06-12 at 11.55.00 PM.png,2,4,5,2
 data/raw/train/freshoranges/Screen Shot 2018-06-12 at 11.57.45 PM.png,2,3,2,5
 data/raw/train/freshoranges/Screen Shot 2018-06-12 at 11.58.56 PM.png,2,3,2,2
 data/raw/train/freshoranges/Screen Shot 2018-06-13 at 12.00.17 AM.png,2,3,2,2
 data/raw/train/freshoranges/Screen Shot 2018-06-13 at 12.00.35 AM.png,2,3,2,5
 data/raw/train/freshoranges/Screen Shot 2018-06-13 at 12.01.10 AM.png,2,3,2,2
 data/raw/train/freshoranges/Screen Shot 2018-06-13 at 12.01.23 AM.png,2,3,2,2
-data/raw/train/freshoranges/Screen Shot 2018-06-13 at 12.01.32 AM.png,2,1,2,2
+data/raw/train/freshoranges/Screen Shot 2018-06-13 at 12.01.32 AM.png,2,1,5,2
 data/raw/train/freshoranges/Screen Shot 2018-06-13 at 12.03.17 AM.png,2,3,2,5
 data/raw/train/freshoranges/Screen Shot 2018-06-13 at 12.03.27 AM.png,2,3,2,2
 data/raw/train/freshoranges/Screen Shot 2018-06-13 at 12.04.34 AM.png,2,5,2,2
@@ -1038,7 +1038,7 @@ data/raw/train/freshoranges/rotated_by_60_Screen Shot 2018-06-13 at 12.13.35 AM.
 data/raw/train/freshoranges/rotated_by_60_Screen Shot 2018-06-13 at 12.16.54 AM.png,2,3,2,2
 data/raw/train/freshoranges/rotated_by_60_Screen Shot 2018-06-13 at 12.19.36 AM.png,2,4,5,5
 data/raw/train/freshoranges/rotated_by_60_Screen Shot 2018-06-13 at 12.19.43 AM.png,2,3,2,0
-data/raw/train/freshoranges/rotated_by_60_Screen Shot 2018-06-13 at 12.20.15 AM.png,2,3,2,0
+data/raw/train/freshoranges/rotated_by_60_Screen Shot 2018-06-13 at 12.20.15 AM.png,2,3,3,0
 data/raw/train/freshoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.52.03 PM.png,2,3,2,2
 data/raw/train/freshoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.55.00 PM.png,2,4,2,5
 data/raw/train/freshoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.57.45 PM.png,2,3,2,2
@@ -1086,7 +1086,7 @@ data/raw/train/freshoranges/translation_Screen Shot 2018-06-12 at 11.57.45 PM.pn
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-12 at 11.58.56 PM.png,2,4,2,3
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.00.17 AM.png,2,4,2,2
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.00.35 AM.png,2,4,2,2
-data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.01.10 AM.png,2,5,2,2
+data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.01.10 AM.png,2,2,2,2
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.01.32 AM.png,2,1,5,5
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.03.27 AM.png,2,4,2,2
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.04.34 AM.png,2,5,2,2
@@ -1097,7 +1097,7 @@ data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.06.59 AM.pn
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.08.32 AM.png,2,4,2,2
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.08.41 AM.png,2,4,0,3
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.09.32 AM.png,2,4,2,2
-data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.09.43 AM.png,2,1,3,1
+data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.09.43 AM.png,2,1,1,1
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.10.04 AM.png,2,5,5,1
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.10.21 AM.png,2,4,2,2
 data/raw/train/freshoranges/translation_Screen Shot 2018-06-13 at 12.13.24 AM.png,2,4,2,2
@@ -1114,7 +1114,7 @@ data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-12 at 11.58.56 PM.
 data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.00.17 AM.png,2,3,2,2
 data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.01.10 AM.png,2,3,2,2
 data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.01.23 AM.png,2,3,2,5
-data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.01.32 AM.png,2,2,0,2
+data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.01.32 AM.png,2,2,5,2
 data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.03.27 AM.png,2,3,2,2
 data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.04.34 AM.png,2,3,2,2
 data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.04.51 AM.png,2,3,2,2
@@ -1131,7 +1131,7 @@ data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.15.39 AM.
 data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.16.54 AM.png,2,3,2,2
 data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.19.36 AM.png,2,4,2,5
 data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.19.43 AM.png,2,3,2,5
-data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.20.15 AM.png,2,3,5,0
+data/raw/train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.20.15 AM.png,2,3,2,0
 data/raw/train/rottenapples/Screen Shot 2018-06-07 at 2.15.50 PM.png,3,3,0,0
 data/raw/train/rottenapples/Screen Shot 2018-06-07 at 2.17.25 PM.png,3,3,0,0
 data/raw/train/rottenapples/Screen Shot 2018-06-07 at 2.23.51 PM.png,3,3,3,3
@@ -1146,7 +1146,7 @@ data/raw/train/rottenapples/Screen Shot 2018-06-07 at 2.47.20 PM.png,3,3,0,3
 data/raw/train/rottenapples/Screen Shot 2018-06-07 at 2.50.09 PM.png,3,3,3,3
 data/raw/train/rottenapples/Screen Shot 2018-06-07 at 2.53.20 PM.png,3,3,0,3
 data/raw/train/rottenapples/Screen Shot 2018-06-07 at 2.56.34 PM.png,3,3,3,3
-data/raw/train/rottenapples/Screen Shot 2018-06-07 at 2.59.38 PM.png,3,4,3,5
+data/raw/train/rottenapples/Screen Shot 2018-06-07 at 2.59.38 PM.png,3,4,5,5
 data/raw/train/rottenapples/Screen Shot 2018-06-07 at 3.00.40 PM.png,3,3,4,3
 data/raw/train/rottenapples/Screen Shot 2018-06-07 at 3.00.46 PM.png,3,3,3,3
 data/raw/train/rottenapples/Screen Shot 2018-06-07 at 3.04.35 PM.png,3,3,3,2
@@ -1170,7 +1170,7 @@ data/raw/train/rottenapples/Screen Shot 2018-06-08 at 2.48.52 PM.png,3,3,0,0
 data/raw/train/rottenapples/Screen Shot 2018-06-08 at 2.49.27 PM.png,3,3,0,4
 data/raw/train/rottenapples/Screen Shot 2018-06-08 at 2.50.33 PM.png,3,3,3,3
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-07 at 2.15.34 PM.png,3,3,3,0
-data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-07 at 2.15.50 PM.png,3,0,0,0
+data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-07 at 2.15.50 PM.png,3,3,0,0
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-07 at 2.17.25 PM.png,3,3,0,3
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-07 at 2.23.51 PM.png,3,3,3,5
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-07 at 2.37.11 PM.png,3,3,3,3
@@ -1204,10 +1204,10 @@ data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.39.51 PM.p
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.41.54 PM.png,3,3,0,0
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.42.06 PM.png,3,3,3,0
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.42.22 PM.png,3,3,3,3
-data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.42.30 PM.png,3,1,0,3
+data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.42.30 PM.png,3,1,3,3
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.42.52 PM.png,3,3,3,0
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.43.54 PM.png,3,3,3,3
-data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.44.13 PM.png,3,4,2,2
+data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.44.13 PM.png,3,5,2,2
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.44.54 PM.png,3,3,3,3
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.47.09 PM.png,3,3,3,3
 data/raw/train/rottenapples/rotated_by_15_Screen Shot 2018-06-08 at 2.48.52 PM.png,3,3,0,0
@@ -1246,7 +1246,7 @@ data/raw/train/rottenapples/rotated_by_30_Screen Shot 2018-06-08 at 2.42.22 PM.p
 data/raw/train/rottenapples/rotated_by_30_Screen Shot 2018-06-08 at 2.42.30 PM.png,3,3,3,4
 data/raw/train/rottenapples/rotated_by_30_Screen Shot 2018-06-08 at 2.42.52 PM.png,3,3,3,3
 data/raw/train/rottenapples/rotated_by_30_Screen Shot 2018-06-08 at 2.43.54 PM.png,3,3,2,3
-data/raw/train/rottenapples/rotated_by_30_Screen Shot 2018-06-08 at 2.44.13 PM.png,3,4,5,5
+data/raw/train/rottenapples/rotated_by_30_Screen Shot 2018-06-08 at 2.44.13 PM.png,3,4,3,5
 data/raw/train/rottenapples/rotated_by_30_Screen Shot 2018-06-08 at 2.47.09 PM.png,3,3,3,3
 data/raw/train/rottenapples/rotated_by_30_Screen Shot 2018-06-08 at 2.48.52 PM.png,3,3,0,0
 data/raw/train/rottenapples/rotated_by_30_Screen Shot 2018-06-08 at 2.49.27 PM.png,3,3,0,4
@@ -1297,7 +1297,7 @@ data/raw/train/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.44.59 PM.p
 data/raw/train/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.45.35 PM.png,3,3,3,2
 data/raw/train/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.46.04 PM.png,3,3,3,0
 data/raw/train/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.46.52 PM.png,3,3,3,3
-data/raw/train/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.50.09 PM.png,3,2,2,0
+data/raw/train/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.50.09 PM.png,3,3,2,0
 data/raw/train/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.51.37 PM.png,3,3,3,3
 data/raw/train/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.53.20 PM.png,3,0,3,3
 data/raw/train/rottenapples/rotated_by_60_Screen Shot 2018-06-07 at 2.56.34 PM.png,3,3,3,0
@@ -1350,7 +1350,7 @@ data/raw/train/rottenapples/rotated_by_75_Screen Shot 2018-06-07 at 3.06.11 PM.p
 data/raw/train/rottenapples/rotated_by_75_Screen Shot 2018-06-08 at 2.29.33 PM.png,3,4,3,3
 data/raw/train/rottenapples/rotated_by_75_Screen Shot 2018-06-08 at 2.31.23 PM.png,3,3,0,3
 data/raw/train/rottenapples/rotated_by_75_Screen Shot 2018-06-08 at 2.35.03 PM.png,3,1,3,3
-data/raw/train/rottenapples/rotated_by_75_Screen Shot 2018-06-08 at 2.39.51 PM.png,3,2,3,5
+data/raw/train/rottenapples/rotated_by_75_Screen Shot 2018-06-08 at 2.39.51 PM.png,3,3,3,5
 data/raw/train/rottenapples/rotated_by_75_Screen Shot 2018-06-08 at 2.42.06 PM.png,3,3,3,3
 data/raw/train/rottenapples/rotated_by_75_Screen Shot 2018-06-08 at 2.42.22 PM.png,3,3,3,0
 data/raw/train/rottenapples/rotated_by_75_Screen Shot 2018-06-08 at 2.42.30 PM.png,3,3,3,3
@@ -1400,7 +1400,7 @@ data/raw/train/rottenapples/saltandpepper_Screen Shot 2018-06-08 at 2.47.09 PM.p
 data/raw/train/rottenapples/saltandpepper_Screen Shot 2018-06-08 at 2.48.52 PM.png,3,3,0,0
 data/raw/train/rottenapples/saltandpepper_Screen Shot 2018-06-08 at 2.49.27 PM.png,3,3,0,4
 data/raw/train/rottenapples/translation_Screen Shot 2018-06-07 at 2.15.34 PM.png,3,4,3,2
-data/raw/train/rottenapples/translation_Screen Shot 2018-06-07 at 2.15.50 PM.png,3,4,0,0
+data/raw/train/rottenapples/translation_Screen Shot 2018-06-07 at 2.15.50 PM.png,3,0,0,0
 data/raw/train/rottenapples/translation_Screen Shot 2018-06-07 at 2.17.25 PM.png,3,4,3,4
 data/raw/train/rottenapples/translation_Screen Shot 2018-06-07 at 2.23.51 PM.png,3,4,3,0
 data/raw/train/rottenapples/translation_Screen Shot 2018-06-07 at 2.37.11 PM.png,3,4,3,3
@@ -1567,7 +1567,7 @@ data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 8.56.30 PM.p
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 8.56.59 PM.png,4,3,4,4
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 8.57.14 PM.png,4,4,4,4
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 8.57.54 PM.png,4,4,4,4
-data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 8.58.07 PM.png,4,4,4,3
+data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 8.58.07 PM.png,4,5,4,3
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 8.58.33 PM.png,4,3,4,0
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.00.17 PM.png,4,3,4,4
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.01.27 PM.png,4,4,4,4
@@ -1587,7 +1587,7 @@ data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.14.01 PM.p
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.14.22 PM.png,4,0,4,4
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.17.19 PM.png,4,2,4,4
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.17.27 PM.png,4,2,4,4
-data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.20.14 PM.png,4,2,4,4
+data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.20.14 PM.png,4,0,4,4
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.22.37 PM.png,4,3,4,4
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.26.21 PM.png,4,5,4,3
 data/raw/train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.28.09 PM.png,4,4,4,4
@@ -1595,7 +1595,7 @@ data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 8.50.15 PM.p
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 8.50.40 PM.png,4,2,4,4
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 8.51.00 PM.png,4,3,4,4
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 8.51.46 PM.png,4,0,4,3
-data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 8.52.01 PM.png,4,2,4,4
+data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 8.52.01 PM.png,4,3,4,4
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 8.52.42 PM.png,4,3,4,4
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 8.53.15 PM.png,4,4,4,4
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 8.54.07 PM.png,4,4,4,4
@@ -1628,7 +1628,7 @@ data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.16.53 PM.p
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.17.19 PM.png,4,2,4,4
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.17.27 PM.png,4,2,4,4
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.25.41 PM.png,4,3,4,4
-data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.26.13 PM.png,4,0,4,4
+data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.26.13 PM.png,4,3,4,4
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.26.21 PM.png,4,4,4,1
 data/raw/train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.28.09 PM.png,4,4,4,4
 data/raw/train/rottenbanana/rotated_by_60_Screen Shot 2018-06-12 at 8.50.15 PM.png,4,2,4,4
@@ -1785,7 +1785,7 @@ data/raw/train/rottenbanana/vertical_flip_Screen Shot 2018-06-12 at 8.55.35 PM.p
 data/raw/train/rottenbanana/vertical_flip_Screen Shot 2018-06-12 at 8.56.30 PM.png,4,1,4,4
 data/raw/train/rottenbanana/vertical_flip_Screen Shot 2018-06-12 at 8.56.59 PM.png,4,3,3,3
 data/raw/train/rottenbanana/vertical_flip_Screen Shot 2018-06-12 at 8.57.14 PM.png,4,4,4,4
-data/raw/train/rottenbanana/vertical_flip_Screen Shot 2018-06-12 at 8.57.22 PM.png,4,4,4,4
+data/raw/train/rottenbanana/vertical_flip_Screen Shot 2018-06-12 at 8.57.22 PM.png,4,4,3,4
 data/raw/train/rottenbanana/vertical_flip_Screen Shot 2018-06-12 at 8.57.54 PM.png,4,4,4,4
 data/raw/train/rottenbanana/vertical_flip_Screen Shot 2018-06-12 at 8.58.33 PM.png,4,4,4,4
 data/raw/train/rottenbanana/vertical_flip_Screen Shot 2018-06-12 at 9.00.49 PM.png,4,1,4,4
@@ -1832,7 +1832,7 @@ data/raw/train/rottenoranges/Screen Shot 2018-06-12 at 11.43.26 PM.png,5,3,3,3
 data/raw/train/rottenoranges/Screen Shot 2018-06-12 at 11.43.54 PM.png,5,1,2,3
 data/raw/train/rottenoranges/Screen Shot 2018-06-12 at 11.44.34 PM.png,5,3,0,5
 data/raw/train/rottenoranges/Screen Shot 2018-06-12 at 11.45.17 PM.png,5,3,3,3
-data/raw/train/rottenoranges/rotated_by_15_Screen Shot 2018-06-12 at 11.18.34 PM.png,5,2,0,0
+data/raw/train/rottenoranges/rotated_by_15_Screen Shot 2018-06-12 at 11.18.34 PM.png,5,3,0,0
 data/raw/train/rottenoranges/rotated_by_15_Screen Shot 2018-06-12 at 11.19.08 PM.png,5,3,5,5
 data/raw/train/rottenoranges/rotated_by_15_Screen Shot 2018-06-12 at 11.20.59 PM.png,5,4,5,4
 data/raw/train/rottenoranges/rotated_by_15_Screen Shot 2018-06-12 at 11.21.10 PM.png,5,1,3,1
@@ -1896,7 +1896,7 @@ data/raw/train/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.27.46 PM
 data/raw/train/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.28.21 PM.png,5,1,5,3
 data/raw/train/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.29.36 PM.png,5,2,5,5
 data/raw/train/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.30.35 PM.png,5,4,5,5
-data/raw/train/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.32.41 PM.png,5,2,2,2
+data/raw/train/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.32.41 PM.png,5,3,2,2
 data/raw/train/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.35.55 PM.png,5,3,3,5
 data/raw/train/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.35.59 PM.png,5,0,3,0
 data/raw/train/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.36.14 PM.png,5,2,5,0
@@ -1952,7 +1952,7 @@ data/raw/train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.30.35 PM
 data/raw/train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.32.41 PM.png,5,2,2,2
 data/raw/train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.35.55 PM.png,5,3,3,5
 data/raw/train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.35.59 PM.png,5,3,3,3
-data/raw/train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.37.07 PM.png,5,3,0,0
+data/raw/train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.37.07 PM.png,5,3,3,0
 data/raw/train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.37.13 PM.png,5,3,3,3
 data/raw/train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.37.31 PM.png,5,3,3,5
 data/raw/train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.37.45 PM.png,5,3,5,2
@@ -1974,7 +1974,7 @@ data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.27.46 PM
 data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.28.21 PM.png,5,3,5,2
 data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.29.36 PM.png,5,3,5,5
 data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.30.35 PM.png,5,4,5,5
-data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.35.55 PM.png,5,3,5,3
+data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.35.55 PM.png,5,3,3,3
 data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.35.59 PM.png,5,3,3,3
 data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.36.14 PM.png,5,3,0,3
 data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.37.07 PM.png,5,3,0,5
@@ -1992,7 +1992,7 @@ data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.44.34 PM
 data/raw/train/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 11.45.17 PM.png,5,3,3,3
 data/raw/train/rottenoranges/translation_Screen Shot 2018-06-12 at 11.18.34 PM.png,5,1,5,0
 data/raw/train/rottenoranges/translation_Screen Shot 2018-06-12 at 11.19.08 PM.png,5,4,3,2
-data/raw/train/rottenoranges/translation_Screen Shot 2018-06-12 at 11.20.59 PM.png,5,4,5,4
+data/raw/train/rottenoranges/translation_Screen Shot 2018-06-12 at 11.20.59 PM.png,5,4,4,4
 data/raw/train/rottenoranges/translation_Screen Shot 2018-06-12 at 11.21.10 PM.png,5,1,3,3
 data/raw/train/rottenoranges/translation_Screen Shot 2018-06-12 at 11.21.35 PM.png,5,1,2,5
 data/raw/train/rottenoranges/translation_Screen Shot 2018-06-12 at 11.21.48 PM.png,5,5,5,5

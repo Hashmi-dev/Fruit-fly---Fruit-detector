@@ -1,0 +1,7 @@
+config,fly_parameters,learning_rate,fly_learning_rate,stimulus,pooling,optimizer,schedule,trainable_parameters,best_epoch,epochs_run,val_accuracy,val_macro_f1,val_fresh_rotten_accuracy,training_minutes,failed
+A,head only,0.001,0.0,flash,mean+max,Adam,constant,786,166,226,0.6779246206558982,0.669228416557333,0.7792462065589819,0.38987008730570477,False
+B,head + edges_syn_strength,0.0001,3e-06,flash,mean+max,Adam,constant,1390,0,6,0.6779246206558982,0.669228416557333,0.7792462065589819,3.4759483337402344,False
+C,head + edges_syn_strength + nodes_time_const,0.0001,3e-06,flash,mean+max,Adam,constant,1455,0,6,0.6779246206558982,0.669228416557333,0.7792462065589819,3.498071225484212,False
+D,head + edges_syn_strength,0.0001,3e-06,sweep,mean+max,Adam,constant,1390,0,6,0.684287812041116,0.6727043196346442,0.784630445423397,3.8432157317797344,False
+E,head + edges_syn_strength,0.0001,1e-06,flash,mean,AdamW,constant,1000,0,6,0.6196769456681351,0.6048813731806951,0.7351933431228586,3.473083742459615,False
+F,head + edges_syn_strength,0.0001,3e-06,sweep,mean+max,Adam,cosine,1390,0,6,0.684287812041116,0.6727043196346442,0.784630445423397,3.842011853059133,False

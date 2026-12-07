@@ -15,3 +15,17 @@ __pycache__/
 # Local secrets and settings
 .env
 kaggle.json
+
+# Unity (generated folders)
+unity/FlyGuard/Library/
+unity/FlyGuard/Temp/
+unity/FlyGuard/Logs/
+unity/FlyGuard/Obj/
+unity/FlyGuard/UserSettings/
+unity/FlyGuard/*.csproj
+unity/FlyGuard/*.sln
+# game clips: frames of real people from the CCTV dataset; recreate with unity/export_demo_clips.py
+unity/FlyGuard/Assets/StreamingAssets/FlyGuardDemo/
+unity/FlyGuard/Assets/StreamingAssets/FlyGuardDemo.meta
+# downloaded video datasets
+data/raw_video/

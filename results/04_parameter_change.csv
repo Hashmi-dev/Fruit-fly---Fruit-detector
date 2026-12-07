@@ -1,0 +1,735 @@
+group,name,pretrained,finetuned,was_trainable,change
+synapse strength,R1 -> L1,0.0068839546,0.0068839546,True,0.0
+synapse strength,R1 -> L2,0.006281414,0.006281414,True,0.0
+synapse strength,R1 -> L3,0.0033828851,0.0033828851,True,0.0
+synapse strength,R1 -> Am,0.010790042,0.010790042,True,0.0
+synapse strength,R1 -> T1,0.03218622,0.03218622,True,0.0
+synapse strength,R2 -> L1,0.006851339,0.006851339,True,0.0
+synapse strength,R2 -> L2,0.006325086,0.006325086,True,0.0
+synapse strength,R2 -> L3,0.0034220035,0.0034220035,True,0.0
+synapse strength,R2 -> Am,0.010601052,0.010601052,True,0.0
+synapse strength,R2 -> T1,0.030391693,0.030391693,True,0.0
+synapse strength,R3 -> L1,0.006986481,0.006986481,True,0.0
+synapse strength,R3 -> L2,0.0060161357,0.0060161357,True,0.0
+synapse strength,R3 -> L3,0.00012430141,0.00012430141,True,0.0
+synapse strength,R3 -> Am,0.013502474,0.013502474,True,0.0
+synapse strength,R3 -> T1,0.050727878,0.050727878,True,0.0
+synapse strength,R4 -> L1,0.00682768,0.00682768,True,0.0
+synapse strength,R4 -> L2,0.00640211,0.00640211,True,0.0
+synapse strength,R4 -> L3,0.0064841574,0.0064841574,True,0.0
+synapse strength,R4 -> Am,0.009840555,0.009840555,True,0.0
+synapse strength,R4 -> T1,0.02735333,0.02735333,True,0.0
+synapse strength,R5 -> L1,0.0068377415,0.0068377415,True,0.0
+synapse strength,R5 -> L2,0.0063825366,0.0063825366,True,0.0
+synapse strength,R5 -> L3,0.011712955,0.011712955,True,0.0
+synapse strength,R5 -> Am,0.009927276,0.009927276,True,0.0
+synapse strength,R5 -> T1,0.026089523,0.026089523,True,0.0
+synapse strength,R6 -> L1,0.0068659317,0.0068659317,True,0.0
+synapse strength,R6 -> L2,0.0063380445,0.0063380445,True,0.0
+synapse strength,R6 -> L3,0.010017878,0.010017878,True,0.0
+synapse strength,R6 -> Am,0.01009967,0.01009967,True,0.0
+synapse strength,R6 -> T1,0.028651604,0.028651604,True,0.0
+synapse strength,R7 -> R8,0.023967778,0.023967778,True,0.0
+synapse strength,R7 -> Mi9,0.14536712,0.14536712,True,0.0
+synapse strength,R7 -> Mi15,3.1123735e-05,3.1123735e-05,True,0.0
+synapse strength,R7 -> Tm5a,0.083427556,0.083427556,True,0.0
+synapse strength,R7 -> Tm5b,0.056350455,0.056350455,True,0.0
+synapse strength,R8 -> R7,0.029763948,0.029763948,True,0.0
+synapse strength,R8 -> L1,0.008177071,0.008177071,True,0.0
+synapse strength,R8 -> L3,0.010229747,0.010229747,True,0.0
+synapse strength,R8 -> Mi1,0.17552719,0.17552719,True,0.0
+synapse strength,R8 -> Mi4,0.063708015,0.063708015,True,0.0
+synapse strength,R8 -> Mi9,0.028528668,0.028528668,True,0.0
+synapse strength,R8 -> Mi15,0.042964283,0.042964283,True,0.0
+synapse strength,R8 -> Tm5c,0.077413045,0.077413045,True,0.0
+synapse strength,R8 -> Tm20,0.01642347,0.01642347,True,0.0
+synapse strength,L1 -> L5,0.0002473123,0.0002473123,True,0.0
+synapse strength,L1 -> Lawf2,0.001189464,0.001189464,True,0.0
+synapse strength,L1 -> C2,0.0014294161,0.0014294161,True,0.0
+synapse strength,L1 -> C3,0.0,0.0,True,0.0
+synapse strength,L1 -> Mi1,0.0006826902,0.0006826902,True,0.0
+synapse strength,L1 -> Tm3,0.00359529,0.00359529,True,0.0
+synapse strength,L2 -> R1,0.014986852,0.014986852,True,0.0
+synapse strength,L2 -> R2,0.009722319,0.009722319,True,0.0
+synapse strength,L2 -> L1,0.0010714333,0.0010714333,True,0.0
+synapse strength,L2 -> L4,0.0023848135,0.0023848135,True,0.0
+synapse strength,L2 -> L5,0.0014394013,0.0014394013,True,0.0
+synapse strength,L2 -> Lawf2,0.016119335,0.016119335,True,0.0
+synapse strength,L2 -> C3,0.0033701616,0.0033701616,True,0.0
+synapse strength,L2 -> Mi1,0.012177509,0.012177509,True,0.0
+synapse strength,L2 -> Mi4,0.006297621,0.006297621,True,0.0
+synapse strength,L2 -> Mi9,0.011821292,0.011821292,True,0.0
+synapse strength,L2 -> T1,0.0,0.0,True,0.0
+synapse strength,L2 -> Tm1,0.0023441568,0.0023441568,True,0.0
+synapse strength,L2 -> Tm2,0.0,0.0,True,0.0
+synapse strength,L2 -> Tm4,0.00097362744,0.00097362744,True,0.0
+synapse strength,L2 -> Tm20,0.0009909809,0.0009909809,True,0.0
+synapse strength,L2 -> TmY3,0.000662328,0.000662328,True,0.0
+synapse strength,L3 -> Lawf1,0.0050353194,0.0050353194,True,0.0
+synapse strength,L3 -> C3,0.05577697,0.05577697,True,0.0
+synapse strength,L3 -> Mi1,2.2866981e-05,2.2866981e-05,True,0.0
+synapse strength,L3 -> Mi2,0.06390866,0.06390866,True,0.0
+synapse strength,L3 -> Mi9,0.11367038,0.11367038,True,0.0
+synapse strength,L3 -> Mi13,0.113829814,0.113829814,True,0.0
+synapse strength,L3 -> Mi15,0.014009225,0.014009225,True,0.0
+synapse strength,L3 -> Tm3,2.612188e-05,2.612188e-05,True,0.0
+synapse strength,L3 -> Tm5Y,0.040955853,0.040955853,True,0.0
+synapse strength,L3 -> Tm5a,0.0042349873,0.0042349873,True,0.0
+synapse strength,L3 -> Tm5c,0.021704251,0.021704251,True,0.0
+synapse strength,L3 -> Tm9,0.039250083,0.039250083,True,0.0
+synapse strength,L3 -> Tm20,0.037020106,0.037020106,True,0.0
+synapse strength,L3 -> Tm28,0.017797967,0.017797967,True,0.0
+synapse strength,L3 -> TmY9,3.0431935e-05,3.0431935e-05,True,0.0
+synapse strength,L3 -> TmY10,0.047503278,0.047503278,True,0.0
+synapse strength,L4 -> R1,0.14651436,0.14651436,True,0.0
+synapse strength,L4 -> R2,0.15158686,0.15158686,True,0.0
+synapse strength,L4 -> R3,0.020800166,0.020800166,True,0.0
+synapse strength,L4 -> R4,0.1528103,0.1528103,True,0.0
+synapse strength,L4 -> R5,0.14742309,0.14742309,True,0.0
+synapse strength,L4 -> R6,0.18974642,0.18974642,True,0.0
+synapse strength,L4 -> L2,0.0,0.0,True,0.0
+synapse strength,L4 -> L3,0.021987695,0.021987695,True,0.0
+synapse strength,L4 -> L4,0.04450788,0.04450788,True,0.0
+synapse strength,L4 -> L5,0.0,0.0,True,0.0
+synapse strength,L4 -> Am,0.033717938,0.033717938,True,0.0
+synapse strength,L4 -> Mi9,0.05345669,0.05345669,True,0.0
+synapse strength,L4 -> T2,0.010857194,0.010857194,True,0.0
+synapse strength,L4 -> Tm2,0.006045493,0.006045493,True,0.0
+synapse strength,L4 -> Tm4,0.0002248189,0.0002248189,True,0.0
+synapse strength,L4 -> Tm9,0.03066903,0.03066903,True,0.0
+synapse strength,L4 -> TmY3,0.012250489,0.012250489,True,0.0
+synapse strength,L4 -> TmY13,0.012387799,0.012387799,True,0.0
+synapse strength,L5 -> L1,0.0,0.0,True,0.0
+synapse strength,L5 -> L2,0.0,0.0,True,0.0
+synapse strength,L5 -> L5,0.0,0.0,True,0.0
+synapse strength,L5 -> C2,5.8282072e-05,5.8282072e-05,True,0.0
+synapse strength,L5 -> C3,6.2379935e-05,6.2379935e-05,True,0.0
+synapse strength,L5 -> Mi1,0.0013959212,0.0013959212,True,0.0
+synapse strength,L5 -> Mi2,0.11309486,0.11309486,True,0.0
+synapse strength,L5 -> Mi4,0.06484714,0.06484714,True,0.0
+synapse strength,L5 -> Mi15,0.0,0.0,True,0.0
+synapse strength,L5 -> T1,0.13723212,0.13723212,True,0.0
+synapse strength,L5 -> T2,1.7918805e-06,1.7918805e-06,True,0.0
+synapse strength,L5 -> Tm3,4.4695713e-05,4.4695713e-05,True,0.0
+synapse strength,L5 -> Tm20,0.36427417,0.36427417,True,0.0
+synapse strength,L5 -> TmY3,0.03363614,0.03363614,True,0.0
+synapse strength,L5 -> TmY13,0.0017901802,0.0017901802,True,0.0
+synapse strength,L5 -> TmY14,4.5757363e-07,4.5757363e-07,True,0.0
+synapse strength,L5 -> TmY18,0.01661295,0.01661295,True,0.0
+synapse strength,Lawf1 -> Tm3,0.1536253,0.1536253,True,0.0
+synapse strength,Lawf2 -> L3,0.03297243,0.03297243,True,0.0
+synapse strength,Lawf2 -> Lawf2,0.0026139172,0.0026139172,True,0.0
+synapse strength,Lawf2 -> Am,0.002950747,0.002950747,True,0.0
+synapse strength,Am -> R1,0.014867636,0.014867636,True,0.0
+synapse strength,Am -> R2,0.011795812,0.011795812,True,0.0
+synapse strength,Am -> R4,0.009956769,0.009956769,True,0.0
+synapse strength,Am -> R5,0.0071192756,0.0071192756,True,0.0
+synapse strength,Am -> L1,0.01064272,0.01064272,True,0.0
+synapse strength,Am -> L2,0.011738378,0.011738378,True,0.0
+synapse strength,Am -> L3,0.04021411,0.04021411,True,0.0
+synapse strength,Am -> L4,0.03601891,0.03601891,True,0.0
+synapse strength,Am -> C2,0.020583294,0.020583294,True,0.0
+synapse strength,Am -> C3,6.964694e-09,6.964694e-09,True,0.0
+synapse strength,Am -> T1,0.0038424765,0.0038424765,True,0.0
+synapse strength,C2 -> L1,0.0,0.0,True,0.0
+synapse strength,C2 -> L2,0.0,0.0,True,0.0
+synapse strength,C2 -> L3,0.006132047,0.006132047,True,0.0
+synapse strength,C2 -> L4,0.040512033,0.040512033,True,0.0
+synapse strength,C2 -> L5,0.034556314,0.034556314,True,0.0
+synapse strength,C2 -> Lawf2,0.032089435,0.032089435,True,0.0
+synapse strength,C2 -> Am,0.0031966486,0.0031966486,True,0.0
+synapse strength,C2 -> Mi1,0.09627862,0.09627862,True,0.0
+synapse strength,C2 -> T1,4.589102e-05,4.589102e-05,True,0.0
+synapse strength,C2 -> T2,0.017712148,0.017712148,True,0.0
+synapse strength,C2 -> T4a,0.08111689,0.08111689,True,0.0
+synapse strength,C2 -> Tm1,2.6908558e-05,2.6908558e-05,True,0.0
+synapse strength,C2 -> Tm9,0.055584148,0.055584148,True,0.0
+synapse strength,C2 -> TmY14,0.073752016,0.073752016,True,0.0
+synapse strength,C3 -> R3,2.459473e-05,2.459473e-05,True,0.0
+synapse strength,C3 -> L1,0.0,0.0,True,0.0
+synapse strength,C3 -> L2,0.0,0.0,True,0.0
+synapse strength,C3 -> L3,0.18455705,0.18455705,True,0.0
+synapse strength,C3 -> L5,0.04609531,0.04609531,True,0.0
+synapse strength,C3 -> Lawf2,0.029911827,0.029911827,True,0.0
+synapse strength,C3 -> Am,0.009722369,0.009722369,True,0.0
+synapse strength,C3 -> CT1(M10),0.0050225295,0.0050225295,True,0.0
+synapse strength,C3 -> Mi1,0.009341264,0.009341264,True,0.0
+synapse strength,C3 -> Mi4,0.014703511,0.014703511,True,0.0
+synapse strength,C3 -> Mi9,0.043101296,0.043101296,True,0.0
+synapse strength,C3 -> T1,0.0007537738,0.0007537738,True,0.0
+synapse strength,C3 -> T2,0.04191756,0.04191756,True,0.0
+synapse strength,C3 -> T4a,0.009478835,0.009478835,True,0.0
+synapse strength,C3 -> T4b,0.016404934,0.016404934,True,0.0
+synapse strength,C3 -> T4c,0.014868291,0.014868291,True,0.0
+synapse strength,C3 -> T4d,0.034441642,0.034441642,True,0.0
+synapse strength,C3 -> Tm1,3.2079297e-05,3.2079297e-05,True,0.0
+synapse strength,C3 -> Tm2,0.05031463,0.05031463,True,0.0
+synapse strength,C3 -> Tm4,3.7145167e-06,3.7145167e-06,True,0.0
+synapse strength,C3 -> Tm9,0.028755581,0.028755581,True,0.0
+synapse strength,C3 -> Tm20,0.06446028,0.06446028,True,0.0
+synapse strength,CT1(Lo1) -> T5a,0.035241485,0.035241485,True,0.0
+synapse strength,CT1(Lo1) -> T5b,0.036905218,0.036905218,True,0.0
+synapse strength,CT1(Lo1) -> T5c,0.031350415,0.031350415,True,0.0
+synapse strength,CT1(Lo1) -> T5d,0.036406152,0.036406152,True,0.0
+synapse strength,CT1(Lo1) -> Tm1,3.415103e-05,3.415103e-05,True,0.0
+synapse strength,CT1(Lo1) -> Tm9,0.019344956,0.019344956,True,0.0
+synapse strength,CT1(M10) -> C3,0.12999628,0.12999628,True,0.0
+synapse strength,CT1(M10) -> Mi1,0.21277106,0.21277106,True,0.0
+synapse strength,CT1(M10) -> T4a,0.021472367,0.021472367,True,0.0
+synapse strength,CT1(M10) -> T4b,0.018098712,0.018098712,True,0.0
+synapse strength,CT1(M10) -> T4c,0.011132485,0.011132485,True,0.0
+synapse strength,CT1(M10) -> T4d,2.2287873e-05,2.2287873e-05,True,0.0
+synapse strength,Mi1 -> L1,0.0,0.0,True,0.0
+synapse strength,Mi1 -> L5,0.046063855,0.046063855,True,0.0
+synapse strength,Mi1 -> C2,0.0026375174,0.0026375174,True,0.0
+synapse strength,Mi1 -> C3,0.022057025,0.022057025,True,0.0
+synapse strength,Mi1 -> CT1(M10),0.18244547,0.18244547,True,0.0
+synapse strength,Mi1 -> Mi2,0.015342208,0.015342208,True,0.0
+synapse strength,Mi1 -> Mi4,0.090021886,0.090021886,True,0.0
+synapse strength,Mi1 -> Mi9,0.025848316,0.025848316,True,0.0
+synapse strength,Mi1 -> Mi10,0.15191767,0.15191767,True,0.0
+synapse strength,Mi1 -> Mi12,0.20092456,0.20092456,True,0.0
+synapse strength,Mi1 -> Mi13,0.1262117,0.1262117,True,0.0
+synapse strength,Mi1 -> Mi14,0.0879405,0.0879405,True,0.0
+synapse strength,Mi1 -> Mi15,0.055781156,0.055781156,True,0.0
+synapse strength,Mi1 -> T2,0.060937643,0.060937643,True,0.0
+synapse strength,Mi1 -> T2a,0.027678793,0.027678793,True,0.0
+synapse strength,Mi1 -> T3,0.019128192,0.019128192,True,0.0
+synapse strength,Mi1 -> T4a,0.029660527,0.029660527,True,0.0
+synapse strength,Mi1 -> T4b,0.029460294,0.029460294,True,0.0
+synapse strength,Mi1 -> T4c,0.0241353,0.0241353,True,0.0
+synapse strength,Mi1 -> T4d,3.9110557e-05,3.9110557e-05,True,0.0
+synapse strength,Mi1 -> Tm1,0.010899097,0.010899097,True,0.0
+synapse strength,Mi1 -> Tm3,0.031203352,0.031203352,True,0.0
+synapse strength,Mi1 -> Tm20,0.054729443,0.054729443,True,0.0
+synapse strength,Mi1 -> TmY3,0.00034042084,0.00034042084,True,0.0
+synapse strength,Mi1 -> TmY9,0.10403642,0.10403642,True,0.0
+synapse strength,Mi1 -> TmY13,0.01822729,0.01822729,True,0.0
+synapse strength,Mi1 -> TmY14,0.06305293,0.06305293,True,0.0
+synapse strength,Mi1 -> TmY15,0.07913091,0.07913091,True,0.0
+synapse strength,Mi1 -> TmY18,0.04017711,0.04017711,True,0.0
+synapse strength,Mi2 -> Mi1,0.010260667,0.010260667,True,0.0
+synapse strength,Mi2 -> T2,0.04034224,0.04034224,True,0.0
+synapse strength,Mi2 -> T2a,0.103137694,0.103137694,True,0.0
+synapse strength,Mi2 -> T3,0.12971573,0.12971573,True,0.0
+synapse strength,Mi2 -> Tm1,3.381486e-05,3.381486e-05,True,0.0
+synapse strength,Mi2 -> TmY18,0.0019854917,0.0019854917,True,0.0
+synapse strength,Mi3 -> T2,0.053325634,0.053325634,True,0.0
+synapse strength,Mi3 -> Tm5b,0.030917333,0.030917333,True,0.0
+synapse strength,Mi4 -> L2,0.013366779,0.013366779,True,0.0
+synapse strength,Mi4 -> C3,0.072727844,0.072727844,True,0.0
+synapse strength,Mi4 -> Mi1,0.019668296,0.019668296,True,0.0
+synapse strength,Mi4 -> Mi4,0.03945761,0.03945761,True,0.0
+synapse strength,Mi4 -> Mi9,0.010632338,0.010632338,True,0.0
+synapse strength,Mi4 -> T1,0.09909144,0.09909144,True,0.0
+synapse strength,Mi4 -> T4a,0.032334577,0.032334577,True,0.0
+synapse strength,Mi4 -> T4b,0.031431135,0.031431135,True,0.0
+synapse strength,Mi4 -> T4c,0.056158688,0.056158688,True,0.0
+synapse strength,Mi4 -> T4d,0.05189544,0.05189544,True,0.0
+synapse strength,Mi4 -> Tm1,3.31359e-05,3.31359e-05,True,0.0
+synapse strength,Mi4 -> Tm2,0.03576347,0.03576347,True,0.0
+synapse strength,Mi4 -> Tm5Y,0.06398066,0.06398066,True,0.0
+synapse strength,Mi4 -> Tm5a,0.04210029,0.04210029,True,0.0
+synapse strength,Mi4 -> Tm5b,0.027638575,0.027638575,True,0.0
+synapse strength,Mi4 -> Tm5c,2.8276158e-05,2.8276158e-05,True,0.0
+synapse strength,Mi4 -> Tm9,0.026474712,0.026474712,True,0.0
+synapse strength,Mi4 -> Tm16,0.008332704,0.008332704,True,0.0
+synapse strength,Mi4 -> Tm20,3.736312e-05,3.736312e-05,True,0.0
+synapse strength,Mi4 -> Tm28,0.17992726,0.17992726,True,0.0
+synapse strength,Mi4 -> TmY3,0.01785236,0.01785236,True,0.0
+synapse strength,Mi4 -> TmY4,0.068316676,0.068316676,True,0.0
+synapse strength,Mi4 -> TmY5a,0.043281484,0.043281484,True,0.0
+synapse strength,Mi4 -> TmY10,0.009380486,0.009380486,True,0.0
+synapse strength,Mi4 -> TmY13,0.0027771338,0.0027771338,True,0.0
+synapse strength,Mi4 -> TmY15,0.039841518,0.039841518,True,0.0
+synapse strength,Mi4 -> TmY18,0.031487223,0.031487223,True,0.0
+synapse strength,Mi9 -> L3,0.097414404,0.097414404,True,0.0
+synapse strength,Mi9 -> Lawf1,0.18164544,0.18164544,True,0.0
+synapse strength,Mi9 -> C3,2.9786438e-06,2.9786438e-06,True,0.0
+synapse strength,Mi9 -> CT1(M10),0.1483271,0.1483271,True,0.0
+synapse strength,Mi9 -> Mi1,0.040592887,0.040592887,True,0.0
+synapse strength,Mi9 -> Mi4,0.03335561,0.03335561,True,0.0
+synapse strength,Mi9 -> Mi10,0.025754955,0.025754955,True,0.0
+synapse strength,Mi9 -> Mi15,0.089605995,0.089605995,True,0.0
+synapse strength,Mi9 -> T2,0.07467607,0.07467607,True,0.0
+synapse strength,Mi9 -> T2a,0.07871982,0.07871982,True,0.0
+synapse strength,Mi9 -> T4a,0.018051716,0.018051716,True,0.0
+synapse strength,Mi9 -> T4b,0.0122766085,0.0122766085,True,0.0
+synapse strength,Mi9 -> T4c,0.01958211,0.01958211,True,0.0
+synapse strength,Mi9 -> T4d,0.01380876,0.01380876,True,0.0
+synapse strength,Mi9 -> Tm1,4.3757525e-05,4.3757525e-05,True,0.0
+synapse strength,Mi9 -> Tm2,0.0138906725,0.0138906725,True,0.0
+synapse strength,Mi9 -> Tm4,0.046728656,0.046728656,True,0.0
+synapse strength,Mi9 -> Tm5a,0.0011431089,0.0011431089,True,0.0
+synapse strength,Mi9 -> Tm5b,0.01122481,0.01122481,True,0.0
+synapse strength,Mi9 -> Tm16,0.05755022,0.05755022,True,0.0
+synapse strength,Mi9 -> TmY3,0.007759461,0.007759461,True,0.0
+synapse strength,Mi9 -> TmY4,0.07062853,0.07062853,True,0.0
+synapse strength,Mi9 -> TmY5a,0.040347494,0.040347494,True,0.0
+synapse strength,Mi9 -> TmY13,0.013621214,0.013621214,True,0.0
+synapse strength,Mi9 -> TmY18,0.0007542434,0.0007542434,True,0.0
+synapse strength,Mi10 -> Lawf1,0.016945155,0.016945155,True,0.0
+synapse strength,Mi10 -> Mi9,4.5086745e-05,4.5086745e-05,True,0.0
+synapse strength,Mi10 -> Mi14,0.23761494,0.23761494,True,0.0
+synapse strength,Mi10 -> T4a,0.13833901,0.13833901,True,0.0
+synapse strength,Mi10 -> T4b,0.10680846,0.10680846,True,0.0
+synapse strength,Mi10 -> T4c,0.078003325,0.078003325,True,0.0
+synapse strength,Mi10 -> T4d,0.0,0.0,True,0.0
+synapse strength,Mi10 -> Tm5b,2.8430866e-05,2.8430866e-05,True,0.0
+synapse strength,Mi10 -> TmY3,0.09296409,0.09296409,True,0.0
+synapse strength,Mi10 -> TmY5a,0.0,0.0,True,0.0
+synapse strength,Mi10 -> TmY14,0.09502521,0.09502521,True,0.0
+synapse strength,Mi12 -> Mi1,0.09535726,0.09535726,True,0.0
+synapse strength,Mi12 -> Mi9,0.0020145027,0.0020145027,True,0.0
+synapse strength,Mi12 -> Tm1,2.6526615e-05,2.6526615e-05,True,0.0
+synapse strength,Mi12 -> Tm2,0.0032263692,0.0032263692,True,0.0
+synapse strength,Mi12 -> Tm3,0.09769441,0.09769441,True,0.0
+synapse strength,Mi12 -> Tm4,0.0054605445,0.0054605445,True,0.0
+synapse strength,Mi13 -> L5,0.04549929,0.04549929,True,0.0
+synapse strength,Mi13 -> Mi1,0.067944415,0.067944415,True,0.0
+synapse strength,Mi13 -> T2,0.025865903,0.025865903,True,0.0
+synapse strength,Mi13 -> Tm1,2.6922982e-05,2.6922982e-05,True,0.0
+synapse strength,Mi13 -> Tm2,0.037164535,0.037164535,True,0.0
+synapse strength,Mi13 -> Tm3,0.08486125,0.08486125,True,0.0
+synapse strength,Mi13 -> Tm4,0.028202752,0.028202752,True,0.0
+synapse strength,Mi13 -> Tm9,0.097152025,0.097152025,True,0.0
+synapse strength,Mi14 -> Tm1,0.016698431,0.016698431,True,0.0
+synapse strength,Mi14 -> Tm4,1.6668272e-06,1.6668272e-06,True,0.0
+synapse strength,Mi14 -> TmY3,0.006860769,0.006860769,True,0.0
+synapse strength,Mi15 -> C3,5.3273667e-05,5.3273667e-05,True,0.0
+synapse strength,Mi15 -> Mi4,0.021192811,0.021192811,True,0.0
+synapse strength,Mi15 -> Mi10,0.23115642,0.23115642,True,0.0
+synapse strength,Mi15 -> Mi15,0.0,0.0,True,0.0
+synapse strength,Mi15 -> Tm5c,0.13753694,0.13753694,True,0.0
+synapse strength,T1 -> L2,0.0,0.0,True,0.0
+synapse strength,T1 -> L5,7.0338065e-05,7.0338065e-05,True,0.0
+synapse strength,T1 -> Tm20,1.8277711e-05,1.8277711e-05,True,0.0
+synapse strength,T2 -> Lawf2,0.014825987,0.014825987,True,0.0
+synapse strength,T2 -> Mi1,1.3260353e-06,1.3260353e-06,True,0.0
+synapse strength,T2 -> T2,0.02352547,0.02352547,True,0.0
+synapse strength,T2 -> Tm5c,0.058208678,0.058208678,True,0.0
+synapse strength,T2 -> TmY5a,0.018412748,0.018412748,True,0.0
+synapse strength,T2 -> TmY15,0.0032602232,0.0032602232,True,0.0
+synapse strength,T2a -> Mi1,5.2579835e-05,5.2579835e-05,True,0.0
+synapse strength,T2a -> T3,0.09368469,0.09368469,True,0.0
+synapse strength,T2a -> Tm3,0.05977975,0.05977975,True,0.0
+synapse strength,T2a -> Tm5Y,0.07226066,0.07226066,True,0.0
+synapse strength,T2a -> Tm5b,0.032265548,0.032265548,True,0.0
+synapse strength,T2a -> Tm28,4.9058257e-05,4.9058257e-05,True,0.0
+synapse strength,T2a -> TmY4,0.00068835885,0.00068835885,True,0.0
+synapse strength,T2a -> TmY5a,0.031238927,0.031238927,True,0.0
+synapse strength,T2a -> TmY9,0.1093988,0.1093988,True,0.0
+synapse strength,T3 -> T2,0.07440336,0.07440336,True,0.0
+synapse strength,T3 -> T2a,0.07548505,0.07548505,True,0.0
+synapse strength,T3 -> Tm3,0.06393012,0.06393012,True,0.0
+synapse strength,T4a -> C3,7.751715e-05,7.751715e-05,True,0.0
+synapse strength,T4a -> CT1(M10),0.038698327,0.038698327,True,0.0
+synapse strength,T4a -> Mi9,0.0,0.0,True,0.0
+synapse strength,T4a -> Mi12,0.026397519,0.026397519,True,0.0
+synapse strength,T4a -> T4a,0.017263955,0.017263955,True,0.0
+synapse strength,T4a -> T4c,0.03211476,0.03211476,True,0.0
+synapse strength,T4a -> T5a,0.0016418378,0.0016418378,True,0.0
+synapse strength,T4a -> TmY14,0.119294204,0.119294204,True,0.0
+synapse strength,T4a -> TmY18,0.051118612,0.051118612,True,0.0
+synapse strength,T4b -> CT1(M10),0.030774793,0.030774793,True,0.0
+synapse strength,T4b -> Mi9,4.100748e-06,4.100748e-06,True,0.0
+synapse strength,T4b -> T4b,0.044255722,0.044255722,True,0.0
+synapse strength,T4b -> T4c,0.060588427,0.060588427,True,0.0
+synapse strength,T4b -> T5b,7.240761e-05,7.240761e-05,True,0.0
+synapse strength,T4b -> TmY15,0.033813175,0.033813175,True,0.0
+synapse strength,T4c -> CT1(M10),0.04564815,0.04564815,True,0.0
+synapse strength,T4c -> Mi9,3.0565723e-05,3.0565723e-05,True,0.0
+synapse strength,T4c -> T4c,0.06498163,0.06498163,True,0.0
+synapse strength,T4c -> T5c,0.0029747782,0.0029747782,True,0.0
+synapse strength,T4c -> TmY4,0.038531777,0.038531777,True,0.0
+synapse strength,T4c -> TmY14,0.0,0.0,True,0.0
+synapse strength,T4c -> TmY15,3.2277152e-05,3.2277152e-05,True,0.0
+synapse strength,T4d -> CT1(M10),0.055997092,0.055997092,True,0.0
+synapse strength,T4d -> T4a,0.074835904,0.074835904,True,0.0
+synapse strength,T4d -> T4d,0.046792522,0.046792522,True,0.0
+synapse strength,T4d -> T5d,0.0006349041,0.0006349041,True,0.0
+synapse strength,T4d -> TmY4,2.7000526e-06,2.7000526e-06,True,0.0
+synapse strength,T4d -> TmY15,0.28068492,0.28068492,True,0.0
+synapse strength,T5a -> CT1(Lo1),0.012575337,0.012575337,True,0.0
+synapse strength,T5a -> T4a,0.00010763491,0.00010763491,True,0.0
+synapse strength,T5a -> T5a,0.026788952,0.026788952,True,0.0
+synapse strength,T5a -> T5b,2.9272562e-06,2.9272562e-06,True,0.0
+synapse strength,T5a -> TmY9,0.15717132,0.15717132,True,0.0
+synapse strength,T5a -> TmY14,2.0355374e-05,2.0355374e-05,True,0.0
+synapse strength,T5a -> TmY15,0.027144441,0.027144441,True,0.0
+synapse strength,T5b -> CT1(Lo1),0.17033826,0.17033826,True,0.0
+synapse strength,T5b -> T2,0.16049404,0.16049404,True,0.0
+synapse strength,T5b -> T4b,0.011721183,0.011721183,True,0.0
+synapse strength,T5b -> T5b,0.02371691,0.02371691,True,0.0
+synapse strength,T5b -> T5d,0.00037667612,0.00037667612,True,0.0
+synapse strength,T5b -> Tm2,0.09124898,0.09124898,True,0.0
+synapse strength,T5b -> TmY14,2.513112e-06,2.513112e-06,True,0.0
+synapse strength,T5b -> TmY15,0.07387879,0.07387879,True,0.0
+synapse strength,T5c -> CT1(Lo1),0.0034631442,0.0034631442,True,0.0
+synapse strength,T5c -> T4c,0.02940214,0.02940214,True,0.0
+synapse strength,T5c -> T5c,0.051574565,0.051574565,True,0.0
+synapse strength,T5c -> Tm2,0.13282628,0.13282628,True,0.0
+synapse strength,T5c -> TmY4,0.044938777,0.044938777,True,0.0
+synapse strength,T5c -> TmY14,4.953896e-07,4.953896e-07,True,0.0
+synapse strength,T5c -> TmY15,0.0,0.0,True,0.0
+synapse strength,T5d -> CT1(Lo1),0.0,0.0,True,0.0
+synapse strength,T5d -> T2,0.0,0.0,True,0.0
+synapse strength,T5d -> T4d,2.1867806e-06,2.1867806e-06,True,0.0
+synapse strength,T5d -> T5d,0.05459588,0.05459588,True,0.0
+synapse strength,T5d -> TmY4,0.0,0.0,True,0.0
+synapse strength,T5d -> TmY15,0.110781215,0.110781215,True,0.0
+synapse strength,Tm1 -> L2,0.0,0.0,True,0.0
+synapse strength,Tm1 -> L5,0.031519014,0.031519014,True,0.0
+synapse strength,Tm1 -> Lawf2,0.07382055,0.07382055,True,0.0
+synapse strength,Tm1 -> C3,0.051997475,0.051997475,True,0.0
+synapse strength,Tm1 -> CT1(Lo1),0.03944658,0.03944658,True,0.0
+synapse strength,Tm1 -> Mi1,0.11119733,0.11119733,True,0.0
+synapse strength,Tm1 -> Mi2,0.11498441,0.11498441,True,0.0
+synapse strength,Tm1 -> Mi4,0.06736948,0.06736948,True,0.0
+synapse strength,Tm1 -> Mi9,4.7938385e-05,4.7938385e-05,True,0.0
+synapse strength,Tm1 -> Mi12,0.09351665,0.09351665,True,0.0
+synapse strength,Tm1 -> Mi13,0.017955938,0.017955938,True,0.0
+synapse strength,Tm1 -> T1,0.02397983,0.02397983,True,0.0
+synapse strength,Tm1 -> T2,0.017373726,0.017373726,True,0.0
+synapse strength,Tm1 -> T2a,0.008335008,0.008335008,True,0.0
+synapse strength,Tm1 -> T3,0.0062287464,0.0062287464,True,0.0
+synapse strength,Tm1 -> T5a,5.198408e-05,5.198408e-05,True,0.0
+synapse strength,Tm1 -> T5b,3.7278314e-05,3.7278314e-05,True,0.0
+synapse strength,Tm1 -> T5c,0.0069930423,0.0069930423,True,0.0
+synapse strength,Tm1 -> T5d,0.0061399927,0.0061399927,True,0.0
+synapse strength,Tm1 -> Tm2,0.023100369,0.023100369,True,0.0
+synapse strength,Tm1 -> Tm4,0.0002851409,0.0002851409,True,0.0
+synapse strength,Tm1 -> Tm5Y,0.06925927,0.06925927,True,0.0
+synapse strength,Tm1 -> Tm9,0.025051188,0.025051188,True,0.0
+synapse strength,Tm1 -> Tm20,6.650957e-05,6.650957e-05,True,0.0
+synapse strength,Tm1 -> Tm28,0.00010309636,0.00010309636,True,0.0
+synapse strength,Tm1 -> TmY4,0.0039079483,0.0039079483,True,0.0
+synapse strength,Tm1 -> TmY9,0.0003158511,0.0003158511,True,0.0
+synapse strength,Tm1 -> TmY15,0.07062327,0.07062327,True,0.0
+synapse strength,Tm2 -> L2,0.0,0.0,True,0.0
+synapse strength,Tm2 -> L5,0.0005873726,0.0005873726,True,0.0
+synapse strength,Tm2 -> Lawf1,5.7761035e-08,5.7761035e-08,True,0.0
+synapse strength,Tm2 -> C3,0.14100796,0.14100796,True,0.0
+synapse strength,Tm2 -> CT1(Lo1),0.016464414,0.016464414,True,0.0
+synapse strength,Tm2 -> Mi4,0.012504159,0.012504159,True,0.0
+synapse strength,Tm2 -> Mi9,0.00010128441,0.00010128441,True,0.0
+synapse strength,Tm2 -> T2,0.005825626,0.005825626,True,0.0
+synapse strength,Tm2 -> T2a,0.093856856,0.093856856,True,0.0
+synapse strength,Tm2 -> T5a,9.39248e-05,9.39248e-05,True,0.0
+synapse strength,Tm2 -> T5b,0.0,0.0,True,0.0
+synapse strength,Tm2 -> T5c,0.014373056,0.014373056,True,0.0
+synapse strength,Tm2 -> T5d,0.019188652,0.019188652,True,0.0
+synapse strength,Tm2 -> Tm1,0.0017609204,0.0017609204,True,0.0
+synapse strength,Tm2 -> Tm4,0.014434978,0.014434978,True,0.0
+synapse strength,Tm2 -> Tm9,0.034108162,0.034108162,True,0.0
+synapse strength,Tm2 -> Tm28,0.14952661,0.14952661,True,0.0
+synapse strength,Tm2 -> TmY3,0.010513113,0.010513113,True,0.0
+synapse strength,Tm2 -> TmY4,0.006459807,0.006459807,True,0.0
+synapse strength,Tm2 -> TmY13,0.107794315,0.107794315,True,0.0
+synapse strength,Tm2 -> TmY15,7.711432e-05,7.711432e-05,True,0.0
+synapse strength,Tm2 -> TmY18,0.027801426,0.027801426,True,0.0
+synapse strength,Tm3 -> L1,0.0,0.0,True,0.0
+synapse strength,Tm3 -> Lawf1,0.087068945,0.087068945,True,0.0
+synapse strength,Tm3 -> Lawf2,0.09097011,0.09097011,True,0.0
+synapse strength,Tm3 -> Mi1,1.9117265e-06,1.9117265e-06,True,0.0
+synapse strength,Tm3 -> Mi11,0.01,0.01,True,0.0
+synapse strength,Tm3 -> Mi14,2.3849923e-05,2.3849923e-05,True,0.0
+synapse strength,Tm3 -> T2,0.023725739,0.023725739,True,0.0
+synapse strength,Tm3 -> T2a,0.05567852,0.05567852,True,0.0
+synapse strength,Tm3 -> T3,0.028373607,0.028373607,True,0.0
+synapse strength,Tm3 -> T4a,3.5993497e-05,3.5993497e-05,True,0.0
+synapse strength,Tm3 -> T4b,6.338173e-05,6.338173e-05,True,0.0
+synapse strength,Tm3 -> T4c,2.163244e-05,2.163244e-05,True,0.0
+synapse strength,Tm3 -> T4d,0.03624888,0.03624888,True,0.0
+synapse strength,Tm3 -> Tm3,0.0019564047,0.0019564047,True,0.0
+synapse strength,Tm3 -> Tm4,0.06306931,0.06306931,True,0.0
+synapse strength,Tm3 -> Tm30,0.008712576,0.008712576,True,0.0
+synapse strength,Tm3 -> TmY3,0.00019964289,0.00019964289,True,0.0
+synapse strength,Tm3 -> TmY5a,0.018141588,0.018141588,True,0.0
+synapse strength,Tm3 -> TmY13,0.0070804534,0.0070804534,True,0.0
+synapse strength,Tm3 -> TmY14,0.0019224662,0.0019224662,True,0.0
+synapse strength,Tm3 -> TmY15,5.080066e-05,5.080066e-05,True,0.0
+synapse strength,Tm3 -> TmY18,0.012591759,0.012591759,True,0.0
+synapse strength,Tm4 -> Lawf2,0.0,0.0,True,0.0
+synapse strength,Tm4 -> C3,3.871538e-05,3.871538e-05,True,0.0
+synapse strength,Tm4 -> Mi4,0.07267711,0.07267711,True,0.0
+synapse strength,Tm4 -> Mi10,0.25465247,0.25465247,True,0.0
+synapse strength,Tm4 -> Mi12,0.32253474,0.32253474,True,0.0
+synapse strength,Tm4 -> Mi13,0.24514404,0.24514404,True,0.0
+synapse strength,Tm4 -> Mi14,1.5042145e-05,1.5042145e-05,True,0.0
+synapse strength,Tm4 -> T2,0.058950625,0.058950625,True,0.0
+synapse strength,Tm4 -> T2a,0.20005438,0.20005438,True,0.0
+synapse strength,Tm4 -> T3,0.14402376,0.14402376,True,0.0
+synapse strength,Tm4 -> T5a,0.03287481,0.03287481,True,0.0
+synapse strength,Tm4 -> T5b,0.07372857,0.07372857,True,0.0
+synapse strength,Tm4 -> T5c,9.864474e-05,9.864474e-05,True,0.0
+synapse strength,Tm4 -> T5d,0.05373608,0.05373608,True,0.0
+synapse strength,Tm4 -> Tm3,0.3195401,0.3195401,True,0.0
+synapse strength,Tm4 -> Tm4,0.029089672,0.029089672,True,0.0
+synapse strength,Tm4 -> TmY3,0.02419164,0.02419164,True,0.0
+synapse strength,Tm4 -> TmY4,3.25341e-06,3.25341e-06,True,0.0
+synapse strength,Tm4 -> TmY5a,0.02629702,0.02629702,True,0.0
+synapse strength,Tm4 -> TmY13,0.0071650273,0.0071650273,True,0.0
+synapse strength,Tm4 -> TmY14,0.03957166,0.03957166,True,0.0
+synapse strength,Tm4 -> TmY15,0.017593522,0.017593522,True,0.0
+synapse strength,Tm5Y -> Tm5a,3.5329827e-05,3.5329827e-05,True,0.0
+synapse strength,Tm5Y -> Tm5b,4.1683677e-05,4.1683677e-05,True,0.0
+synapse strength,Tm5Y -> Tm20,4.1031246e-05,4.1031246e-05,True,0.0
+synapse strength,Tm5Y -> TmY5a,0.015205922,0.015205922,True,0.0
+synapse strength,Tm5Y -> TmY10,0.020072354,0.020072354,True,0.0
+synapse strength,Tm5a -> Tm5a,0.019197123,0.019197123,True,0.0
+synapse strength,Tm5a -> Tm5b,0.06604378,0.06604378,True,0.0
+synapse strength,Tm5b -> Mi3,0.105681,0.105681,True,0.0
+synapse strength,Tm5b -> Mi10,7.400429e-05,7.400429e-05,True,0.0
+synapse strength,Tm5b -> Tm5a,0.0,0.0,True,0.0
+synapse strength,Tm5b -> Tm5b,0.030508544,0.030508544,True,0.0
+synapse strength,Tm5b -> Tm5c,0.035775494,0.035775494,True,0.0
+synapse strength,Tm5c -> Mi4,0.08352017,0.08352017,True,0.0
+synapse strength,Tm5c -> Mi15,0.09310023,0.09310023,True,0.0
+synapse strength,Tm5c -> Tm5Y,0.0452785,0.0452785,True,0.0
+synapse strength,Tm5c -> Tm5b,0.011788586,0.011788586,True,0.0
+synapse strength,Tm5c -> Tm16,0.03191356,0.03191356,True,0.0
+synapse strength,Tm9 -> CT1(Lo1),0.055994567,0.055994567,True,0.0
+synapse strength,Tm9 -> Mi9,0.02842127,0.02842127,True,0.0
+synapse strength,Tm9 -> T5a,0.025000397,0.025000397,True,0.0
+synapse strength,Tm9 -> T5b,0.02566398,0.02566398,True,0.0
+synapse strength,Tm9 -> T5c,0.02778047,0.02778047,True,0.0
+synapse strength,Tm9 -> T5d,0.030567339,0.030567339,True,0.0
+synapse strength,Tm9 -> Tm1,0.029862855,0.029862855,True,0.0
+synapse strength,Tm9 -> Tm2,0.0362889,0.0362889,True,0.0
+synapse strength,Tm9 -> Tm5Y,1.1898026e-06,1.1898026e-06,True,0.0
+synapse strength,Tm9 -> Tm28,0.04780155,0.04780155,True,0.0
+synapse strength,Tm9 -> TmY4,4.1882977e-06,4.1882977e-06,True,0.0
+synapse strength,Tm9 -> TmY9,9.310257e-05,9.310257e-05,True,0.0
+synapse strength,Tm9 -> TmY15,0.020553714,0.020553714,True,0.0
+synapse strength,Tm16 -> Lawf1,3.68319e-07,3.68319e-07,True,0.0
+synapse strength,Tm16 -> Lawf2,7.9129376e-07,7.9129376e-07,True,0.0
+synapse strength,Tm16 -> Mi9,2.772444e-06,2.772444e-06,True,0.0
+synapse strength,Tm16 -> T2,0.014926696,0.014926696,True,0.0
+synapse strength,Tm16 -> Tm1,0.056081295,0.056081295,True,0.0
+synapse strength,Tm16 -> Tm2,0.00012489574,0.00012489574,True,0.0
+synapse strength,Tm16 -> Tm4,6.2591695e-05,6.2591695e-05,True,0.0
+synapse strength,Tm16 -> Tm5Y,0.08941538,0.08941538,True,0.0
+synapse strength,Tm16 -> Tm5c,0.016741678,0.016741678,True,0.0
+synapse strength,Tm16 -> Tm9,1.7716962e-06,1.7716962e-06,True,0.0
+synapse strength,Tm16 -> TmY3,0.04906508,0.04906508,True,0.0
+synapse strength,Tm16 -> TmY5a,8.19881e-05,8.19881e-05,True,0.0
+synapse strength,Tm16 -> TmY10,0.06807853,0.06807853,True,0.0
+synapse strength,Tm16 -> TmY13,0.063191555,0.063191555,True,0.0
+synapse strength,Tm16 -> TmY14,0.0073535815,0.0073535815,True,0.0
+synapse strength,Tm20 -> Mi2,0.19307017,0.19307017,True,0.0
+synapse strength,Tm20 -> Mi9,0.11388818,0.11388818,True,0.0
+synapse strength,Tm20 -> Tm5Y,0.015054638,0.015054638,True,0.0
+synapse strength,Tm20 -> Tm9,0.12663807,0.12663807,True,0.0
+synapse strength,Tm20 -> Tm20,0.024525778,0.024525778,True,0.0
+synapse strength,Tm28 -> Tm5Y,0.010184673,0.010184673,True,0.0
+synapse strength,Tm28 -> TmY4,4.117231e-06,4.117231e-06,True,0.0
+synapse strength,Tm28 -> TmY9,5.0191626e-05,5.0191626e-05,True,0.0
+synapse strength,TmY3 -> T2,4.106143e-06,4.106143e-06,True,0.0
+synapse strength,TmY3 -> Tm4,7.2150226e-07,7.2150226e-07,True,0.0
+synapse strength,TmY3 -> TmY3,0.075736575,0.075736575,True,0.0
+synapse strength,TmY3 -> TmY4,0.04740127,0.04740127,True,0.0
+synapse strength,TmY3 -> TmY5a,0.02435502,0.02435502,True,0.0
+synapse strength,TmY3 -> TmY13,0.021808831,0.021808831,True,0.0
+synapse strength,TmY3 -> TmY14,3.2975308e-07,3.2975308e-07,True,0.0
+synapse strength,TmY3 -> TmY15,0.005903882,0.005903882,True,0.0
+synapse strength,TmY4 -> Mi3,0.15153469,0.15153469,True,0.0
+synapse strength,TmY4 -> Mi4,0.0,0.0,True,0.0
+synapse strength,TmY4 -> Mi13,3.307102e-07,3.307102e-07,True,0.0
+synapse strength,TmY4 -> T2,0.11254711,0.11254711,True,0.0
+synapse strength,TmY4 -> T5d,0.007039137,0.007039137,True,0.0
+synapse strength,TmY4 -> TmY4,0.10010464,0.10010464,True,0.0
+synapse strength,TmY4 -> TmY5a,0.009924025,0.009924025,True,0.0
+synapse strength,TmY4 -> TmY9,5.681932e-05,5.681932e-05,True,0.0
+synapse strength,TmY4 -> TmY14,1.5328952e-06,1.5328952e-06,True,0.0
+synapse strength,TmY5a -> Mi2,0.022628656,0.022628656,True,0.0
+synapse strength,TmY5a -> Mi3,0.047597393,0.047597393,True,0.0
+synapse strength,TmY5a -> T2,0.057085343,0.057085343,True,0.0
+synapse strength,TmY5a -> T2a,0.12084442,0.12084442,True,0.0
+synapse strength,TmY5a -> Tm16,0.05216175,0.05216175,True,0.0
+synapse strength,TmY5a -> TmY3,0.01976141,0.01976141,True,0.0
+synapse strength,TmY5a -> TmY4,0.06070876,0.06070876,True,0.0
+synapse strength,TmY5a -> TmY14,0.00013973968,0.00013973968,True,0.0
+synapse strength,TmY5a -> TmY15,0.039859142,0.039859142,True,0.0
+synapse strength,TmY5a -> TmY18,0.014552392,0.014552392,True,0.0
+synapse strength,TmY9 -> Mi13,0.07903108,0.07903108,True,0.0
+synapse strength,TmY9 -> TmY4,0.00044699595,0.00044699595,True,0.0
+synapse strength,TmY9 -> TmY9,0.02748311,0.02748311,True,0.0
+synapse strength,TmY10 -> Mi4,0.008779245,0.008779245,True,0.0
+synapse strength,TmY10 -> T2a,0.009328314,0.009328314,True,0.0
+synapse strength,TmY10 -> Tm5b,0.005075664,0.005075664,True,0.0
+synapse strength,TmY10 -> Tm5c,0.017334921,0.017334921,True,0.0
+synapse strength,TmY10 -> Tm9,0.022592505,0.022592505,True,0.0
+synapse strength,TmY10 -> Tm16,0.00067831605,0.00067831605,True,0.0
+synapse strength,TmY10 -> Tm20,5.1447747e-05,5.1447747e-05,True,0.0
+synapse strength,TmY10 -> Tm28,0.03278497,0.03278497,True,0.0
+synapse strength,TmY10 -> TmY4,2.9715761e-06,2.9715761e-06,True,0.0
+synapse strength,TmY10 -> TmY9,4.4914006e-05,4.4914006e-05,True,0.0
+synapse strength,TmY13 -> Mi4,0.010850585,0.010850585,True,0.0
+synapse strength,TmY13 -> T2,0.04586344,0.04586344,True,0.0
+synapse strength,TmY13 -> Tm5b,5.49983e-06,5.49983e-06,True,0.0
+synapse strength,TmY13 -> Tm16,0.15013094,0.15013094,True,0.0
+synapse strength,TmY13 -> TmY5a,0.08277972,0.08277972,True,0.0
+synapse strength,TmY14 -> C3,0.054270606,0.054270606,True,0.0
+synapse strength,TmY14 -> Mi12,0.20249537,0.20249537,True,0.0
+synapse strength,TmY14 -> Mi13,8.54267e-06,8.54267e-06,True,0.0
+synapse strength,TmY14 -> Tm9,0.18236017,0.18236017,True,0.0
+synapse strength,TmY14 -> Tm16,0.025751432,0.025751432,True,0.0
+synapse strength,TmY14 -> TmY4,0.004946408,0.004946408,True,0.0
+synapse strength,TmY15 -> Mi4,3.6578942e-05,3.6578942e-05,True,0.0
+synapse strength,TmY15 -> Mi9,0.10809786,0.10809786,True,0.0
+synapse strength,TmY15 -> T2,6.276759e-05,6.276759e-05,True,0.0
+synapse strength,TmY15 -> T2a,0.024312986,0.024312986,True,0.0
+synapse strength,TmY15 -> T4a,0.0032117453,0.0032117453,True,0.0
+synapse strength,TmY15 -> T4b,0.0061113257,0.0061113257,True,0.0
+synapse strength,TmY15 -> T4c,0.014668043,0.014668043,True,0.0
+synapse strength,TmY15 -> T4d,0.0041401656,0.0041401656,True,0.0
+synapse strength,TmY15 -> T5a,0.0320626,0.0320626,True,0.0
+synapse strength,TmY15 -> T5b,0.031391714,0.031391714,True,0.0
+synapse strength,TmY15 -> T5c,0.04672193,0.04672193,True,0.0
+synapse strength,TmY15 -> T5d,0.046719026,0.046719026,True,0.0
+synapse strength,TmY15 -> Tm1,0.016072042,0.016072042,True,0.0
+synapse strength,TmY15 -> Tm2,0.14783692,0.14783692,True,0.0
+synapse strength,TmY15 -> Tm3,0.02897567,0.02897567,True,0.0
+synapse strength,TmY15 -> Tm4,0.0438664,0.0438664,True,0.0
+synapse strength,TmY15 -> Tm9,0.002994574,0.002994574,True,0.0
+synapse strength,TmY15 -> TmY3,0.013736732,0.013736732,True,0.0
+synapse strength,TmY15 -> TmY14,0.022974413,0.022974413,True,0.0
+synapse strength,TmY15 -> TmY18,0.009619824,0.009619824,True,0.0
+synapse strength,TmY18 -> Mi4,0.074041516,0.074041516,True,0.0
+synapse strength,TmY18 -> Mi10,0.03945411,0.03945411,True,0.0
+synapse strength,TmY18 -> T2,7.187957e-05,7.187957e-05,True,0.0
+synapse strength,TmY18 -> TmY5a,0.006082101,0.006082101,True,0.0
+synapse strength,TmY18 -> TmY9,0.08201835,0.08201835,True,0.0
+synapse strength,TmY18 -> TmY15,6.8580164e-05,6.8580164e-05,True,0.0
+synapse strength,TmY18 -> TmY18,0.082530305,0.082530305,True,0.0
+time constant,R1,0.019635811,0.019635811,False,0.0
+time constant,R2,0.019969609,0.019969609,False,0.0
+time constant,R3,0.019493349,0.019493349,False,0.0
+time constant,R4,0.0194318,0.0194318,False,0.0
+time constant,R5,0.019794207,0.019794207,False,0.0
+time constant,R6,0.019599944,0.019599944,False,0.0
+time constant,R7,0.019719968,0.019719968,False,0.0
+time constant,R8,0.019694192,0.019694192,False,0.0
+time constant,L1,0.052836616,0.052836616,False,0.0
+time constant,L2,0.04835214,0.04835214,False,0.0
+time constant,L3,0.0198303,0.0198303,False,0.0
+time constant,L4,0.01976992,0.01976992,False,0.0
+time constant,L5,0.019779038,0.019779038,False,0.0
+time constant,Lawf1,0.15198858,0.15198858,False,0.0
+time constant,Lawf2,0.01991219,0.01991219,False,0.0
+time constant,Am,0.01983942,0.01983942,False,0.0
+time constant,C2,0.019956838,0.019956838,False,0.0
+time constant,C3,0.16500297,0.16500297,False,0.0
+time constant,CT1(Lo1),0.019943997,0.019943997,False,0.0
+time constant,CT1(M10),0.30601826,0.30601826,False,0.0
+time constant,Mi1,0.01981479,0.01981479,False,0.0
+time constant,Mi2,0.019752495,0.019752495,False,0.0
+time constant,Mi3,0.019705148,0.019705148,False,0.0
+time constant,Mi4,0.019901749,0.019901749,False,0.0
+time constant,Mi9,0.019637251,0.019637251,False,0.0
+time constant,Mi10,0.037217073,0.037217073,False,0.0
+time constant,Mi11,0.05,0.05,False,0.0
+time constant,Mi12,0.23687683,0.23687683,False,0.0
+time constant,Mi13,0.019670047,0.019670047,False,0.0
+time constant,Mi14,0.019691313,0.019691313,False,0.0
+time constant,Mi15,0.019872226,0.019872226,False,0.0
+time constant,T1,0.01951974,0.01951974,False,0.0
+time constant,T2,0.019785814,0.019785814,False,0.0
+time constant,T2a,0.019724531,0.019724531,False,0.0
+time constant,T3,0.01978718,0.01978718,False,0.0
+time constant,T4a,0.01982171,0.01982171,False,0.0
+time constant,T4b,0.01984117,0.01984117,False,0.0
+time constant,T4c,0.019934246,0.019934246,False,0.0
+time constant,T4d,0.06902533,0.06902533,False,0.0
+time constant,T5a,0.01962122,0.01962122,False,0.0
+time constant,T5b,0.019915018,0.019915018,False,0.0
+time constant,T5c,0.019572033,0.019572033,False,0.0
+time constant,T5d,0.019892098,0.019892098,False,0.0
+time constant,Tm1,0.019709438,0.019709438,False,0.0
+time constant,Tm2,0.019878892,0.019878892,False,0.0
+time constant,Tm3,0.019860206,0.019860206,False,0.0
+time constant,Tm4,0.12937608,0.12937608,False,0.0
+time constant,Tm5Y,0.10885754,0.10885754,False,0.0
+time constant,Tm5a,0.01988274,0.01988274,False,0.0
+time constant,Tm5b,0.019699031,0.019699031,False,0.0
+time constant,Tm5c,0.019777166,0.019777166,False,0.0
+time constant,Tm9,0.019946165,0.019946165,False,0.0
+time constant,Tm16,0.019884316,0.019884316,False,0.0
+time constant,Tm20,0.019776423,0.019776423,False,0.0
+time constant,Tm28,0.16703047,0.16703047,False,0.0
+time constant,Tm30,0.3162951,0.3162951,False,0.0
+time constant,TmY3,0.071991615,0.071991615,False,0.0
+time constant,TmY4,0.019455703,0.019455703,False,0.0
+time constant,TmY5a,0.019913334,0.019913334,False,0.0
+time constant,TmY9,0.019550983,0.019550983,False,0.0
+time constant,TmY10,0.01990285,0.01990285,False,0.0
+time constant,TmY13,0.019817661,0.019817661,False,0.0
+time constant,TmY14,0.019880714,0.019880714,False,0.0
+time constant,TmY15,0.01969448,0.01969448,False,0.0
+time constant,TmY18,0.01960123,0.01960123,False,0.0
+resting level (bias),R1,0.44422865,0.44422865,False,0.0
+resting level (bias),R2,0.472397,0.472397,False,0.0
+resting level (bias),R3,0.28656757,0.28656757,False,0.0
+resting level (bias),R4,0.5281756,0.5281756,False,0.0
+resting level (bias),R5,0.5233723,0.5233723,False,0.0
+resting level (bias),R6,0.48809856,0.48809856,False,0.0
+resting level (bias),R7,0.39939502,0.39939502,False,0.0
+resting level (bias),R8,0.79110134,0.79110134,False,0.0
+resting level (bias),L1,0.5289469,0.5289469,False,0.0
+resting level (bias),L2,0.5675553,0.5675553,False,0.0
+resting level (bias),L3,0.63109887,0.63109887,False,0.0
+resting level (bias),L4,0.72940546,0.72940546,False,0.0
+resting level (bias),L5,0.33647528,0.33647528,False,0.0
+resting level (bias),Lawf1,0.5390768,0.5390768,False,0.0
+resting level (bias),Lawf2,0.6340526,0.6340526,False,0.0
+resting level (bias),Am,0.6675391,0.6675391,False,0.0
+resting level (bias),C2,0.18055178,0.18055178,False,0.0
+resting level (bias),C3,0.4015209,0.4015209,False,0.0
+resting level (bias),CT1(Lo1),0.14022973,0.14022973,False,0.0
+resting level (bias),CT1(M10),0.44710654,0.44710654,False,0.0
+resting level (bias),Mi1,0.79546183,0.79546183,False,0.0
+resting level (bias),Mi2,0.20794491,0.20794491,False,0.0
+resting level (bias),Mi3,0.50428075,0.50428075,False,0.0
+resting level (bias),Mi4,0.2131877,0.2131877,False,0.0
+resting level (bias),Mi9,0.559333,0.559333,False,0.0
+resting level (bias),Mi10,0.5674752,0.5674752,False,0.0
+resting level (bias),Mi11,0.66220236,0.66220236,False,0.0
+resting level (bias),Mi12,0.43716633,0.43716633,False,0.0
+resting level (bias),Mi13,0.20714383,0.20714383,False,0.0
+resting level (bias),Mi14,0.5023961,0.5023961,False,0.0
+resting level (bias),Mi15,0.5417074,0.5417074,False,0.0
+resting level (bias),T1,0.6125096,0.6125096,False,0.0
+resting level (bias),T2,0.75345117,0.75345117,False,0.0
+resting level (bias),T2a,0.5516178,0.5516178,False,0.0
+resting level (bias),T3,0.52507466,0.52507466,False,0.0
+resting level (bias),T4a,0.5668987,0.5668987,False,0.0
+resting level (bias),T4b,0.3580194,0.3580194,False,0.0
+resting level (bias),T4c,0.6801169,0.6801169,False,0.0
+resting level (bias),T4d,0.4667519,0.4667519,False,0.0
+resting level (bias),T5a,0.63578296,0.63578296,False,0.0
+resting level (bias),T5b,0.49753743,0.49753743,False,0.0
+resting level (bias),T5c,0.6682521,0.6682521,False,0.0
+resting level (bias),T5d,0.60567117,0.60567117,False,0.0
+resting level (bias),Tm1,0.23718964,0.23718964,False,0.0
+resting level (bias),Tm2,0.5730442,0.5730442,False,0.0
+resting level (bias),Tm3,0.76054275,0.76054275,False,0.0
+resting level (bias),Tm4,0.65967613,0.65967613,False,0.0
+resting level (bias),Tm5Y,0.47836846,0.47836846,False,0.0
+resting level (bias),Tm5a,0.5895979,0.5895979,False,0.0
+resting level (bias),Tm5b,0.60710907,0.60710907,False,0.0
+resting level (bias),Tm5c,0.6089026,0.6089026,False,0.0
+resting level (bias),Tm9,0.592862,0.592862,False,0.0
+resting level (bias),Tm16,0.61150503,0.61150503,False,0.0
+resting level (bias),Tm20,0.6062858,0.6062858,False,0.0
+resting level (bias),Tm28,0.47353762,0.47353762,False,0.0
+resting level (bias),Tm30,0.34384453,0.34384453,False,0.0
+resting level (bias),TmY3,0.55159354,0.55159354,False,0.0
+resting level (bias),TmY4,0.5270051,0.5270051,False,0.0
+resting level (bias),TmY5a,0.54962796,0.54962796,False,0.0
+resting level (bias),TmY9,0.48272786,0.48272786,False,0.0
+resting level (bias),TmY10,0.5513984,0.5513984,False,0.0
+resting level (bias),TmY13,0.6150461,0.6150461,False,0.0
+resting level (bias),TmY14,0.5859331,0.5859331,False,0.0
+resting level (bias),TmY15,0.0067284084,0.0067284084,False,0.0
+resting level (bias),TmY18,0.49917635,0.49917635,False,0.0

@@ -1,0 +1,3 @@
+model_1,model_2,both_right,only_model_1_right,only_model_2_right,both_wrong
+proposed fly model,tiny CNN,1291,177,284,291
+proposed fly model,frozen fly + logistic regression,1309,159,197,378
